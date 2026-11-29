@@ -1,0 +1,2 @@
+{"t": 1795948289.543, "path": "/v1/messages?beta=true", "stream": true, "tools_offered": 14, "answer": "Grep", "answer_text": null, "tool_results_seen": []}
+{"t": 1795948290.675, "path": "/v1/messages?beta=true", "stream": true, "tools_offered": 14, "answer": "text", "answer_text": "Done.", "tool_results_seen": [{"tool_use_id": "toolu_item7_0", "is_error": false, "text": "Found 1 file\nwork\\seed.txt"}]}

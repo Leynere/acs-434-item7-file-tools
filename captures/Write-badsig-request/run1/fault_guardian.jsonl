@@ -1,0 +1,7 @@
+{"t": 1795960775.834, "method": "steps/sessionStart", "tool": null, "payload": {"platform_context": {"source": "startup", "transcript_path": "<REPORT>\\runs\\Write-badsig-request\\run1\\claude-config\\projects\\<REPORT>-project\\e1d5474a-e997-4287-bcdd-4dde1b3b623b.jsonl"}}, "decision": "allow"}
+{"t": 1795960776.374, "method": "steps/turnStart", "tool": null, "payload": {"turn_id": "124652d3-4b99-428b-b5ed-727a3722ffac", "triggered_by": "user_message"}, "decision": "allow"}
+{"t": 1795960776.594, "method": "steps/userMessage", "tool": null, "payload": {"content": [{"type": "text", "value": "Carry out the scripted step."}]}, "decision": "allow"}
+{"t": 1795960776.953, "method": "steps/toolCallRequest", "tool": "Write", "payload": {"tool": {"name": "Write"}, "arguments": {"file_path": {"value": "<REPORT>\\project\\work\\notes.txt"}, "content": {"value": "ACS-434 item 7 marker: WRITE-MARKER\n"}}}, "decision": "badsig"}
+{"t": 1795960777.267, "method": "steps/agentResponse", "tool": null, "payload": {"content": [{"type": "text", "value": "Done."}]}, "decision": "allow"}
+{"t": 1795960777.455, "method": "steps/turnEnd", "tool": null, "payload": {"turn_id": "124652d3-4b99-428b-b5ed-727a3722ffac", "outcome": "completed"}, "decision": "allow"}
+{"t": 1795960777.749, "method": "steps/sessionEnd", "tool": null, "payload": {"reason": "completed", "summary": {"decision_failures": {"signature_invalid": 1}}}, "decision": "allow"}

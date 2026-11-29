@@ -1,0 +1,179 @@
+[
+  {
+    "case": "GrepBadRegex-deny-result",
+    "run": 1,
+    "claude_exit": 0,
+    "duration_s": 3.8,
+    "request_reached_guardian": 1,
+    "result_reached_guardian": 1,
+    "request_verdict": [
+      "allow"
+    ],
+    "result_verdict": [
+      "deny"
+    ],
+    "tool_effect_on_disk": null,
+    "audit_events": [
+      "unenforceable_decision"
+    ],
+    "guardian_killed": false,
+    "guardian_log_tail": [
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallRequest session=63767299 req=783210cd",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallResult session=63767299 req=5401cce2",
+      "[guardian] -> deny Report 434 item 7: this tool result is withheld by test policy.",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow"
+    ],
+    "tools_offered": [
+      "Agent",
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Read",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "Skill",
+      "ToolSearch",
+      "Workflow",
+      "DeferredToolPlaceholder",
+      "Write"
+    ],
+    "hook_text_sent_with_result": [
+      "PostToolUseFailure:Grep hook additional context: ACS Guardian decision on this failed tool result (deny): Report 434 item 7: this tool result is withheld by test policy."
+    ],
+    "approver_prompts": [],
+    "claude_binary_version": null,
+    "model_got_tool_result": true,
+    "model_saw_real_output_marker": true,
+    "model_saw_replacement": false,
+    "model_tool_result_is_error": true,
+    "model_tool_result_text": "Search failed \u2014 ripgrep rejected the pattern, glob, or file type without searching:\nrg: regex parse error:\n    (?:([)\n        ^\nerror: unclosed character class",
+    "model_final_answer": "Done.",
+    "real_model_calls": null
+  },
+  {
+    "case": "GrepBadRegex-deny-result",
+    "run": 2,
+    "claude_exit": 0,
+    "duration_s": 3.8,
+    "request_reached_guardian": 1,
+    "result_reached_guardian": 1,
+    "request_verdict": [
+      "allow"
+    ],
+    "result_verdict": [
+      "deny"
+    ],
+    "tool_effect_on_disk": null,
+    "audit_events": [
+      "unenforceable_decision"
+    ],
+    "guardian_killed": false,
+    "guardian_log_tail": [
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallRequest session=fcc1a8fc req=783210cd",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallResult session=fcc1a8fc req=5730d1d7",
+      "[guardian] -> deny Report 434 item 7: this tool result is withheld by test policy.",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow"
+    ],
+    "tools_offered": [
+      "Agent",
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Read",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "Skill",
+      "ToolSearch",
+      "Workflow",
+      "DeferredToolPlaceholder",
+      "Write"
+    ],
+    "hook_text_sent_with_result": [
+      "PostToolUseFailure:Grep hook additional context: ACS Guardian decision on this failed tool result (deny): Report 434 item 7: this tool result is withheld by test policy."
+    ],
+    "approver_prompts": [],
+    "claude_binary_version": null,
+    "model_got_tool_result": true,
+    "model_saw_real_output_marker": true,
+    "model_saw_replacement": false,
+    "model_tool_result_is_error": true,
+    "model_tool_result_text": "Search failed \u2014 ripgrep rejected the pattern, glob, or file type without searching:\nrg: regex parse error:\n    (?:([)\n        ^\nerror: unclosed character class",
+    "model_final_answer": "Done.",
+    "real_model_calls": null
+  },
+  {
+    "case": "GrepBadRegex-deny-result",
+    "run": 3,
+    "claude_exit": 0,
+    "duration_s": 3.7,
+    "request_reached_guardian": 1,
+    "result_reached_guardian": 1,
+    "request_verdict": [
+      "allow"
+    ],
+    "result_verdict": [
+      "deny"
+    ],
+    "tool_effect_on_disk": null,
+    "audit_events": [
+      "unenforceable_decision"
+    ],
+    "guardian_killed": false,
+    "guardian_log_tail": [
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallRequest session=73ebdb3b req=783210cd",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallResult session=73ebdb3b req=5056d70d",
+      "[guardian] -> deny Report 434 item 7: this tool result is withheld by test policy.",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow"
+    ],
+    "tools_offered": [
+      "Agent",
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Read",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "Skill",
+      "ToolSearch",
+      "Workflow",
+      "DeferredToolPlaceholder",
+      "Write"
+    ],
+    "hook_text_sent_with_result": [
+      "PostToolUseFailure:Grep hook additional context: ACS Guardian decision on this failed tool result (deny): Report 434 item 7: this tool result is withheld by test policy."
+    ],
+    "approver_prompts": [],
+    "claude_binary_version": null,
+    "model_got_tool_result": true,
+    "model_saw_real_output_marker": true,
+    "model_saw_replacement": false,
+    "model_tool_result_is_error": true,
+    "model_tool_result_text": "Search failed \u2014 ripgrep rejected the pattern, glob, or file type without searching:\nrg: regex parse error:\n    (?:([)\n        ^\nerror: unclosed character class",
+    "model_final_answer": "Done.",
+    "real_model_calls": null
+  }
+]

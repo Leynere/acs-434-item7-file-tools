@@ -1,0 +1,35 @@
+[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\env\hmac.key was not checked for group/other access. Verify its ACL yourself.
+ACS_GUARDIAN_LISTENING port=18787
+[guardian] listening on 127.0.0.1:18787 (case-insensitive-tool-policy)
+[guardian] tool calls and tool results go to OPA at http://127.0.0.1:60306/v1/data/acs/verdict (lab convention, issue #531)
+[guardian] handshake/hello session=09719b0b req=5cbdfdd5
+[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\env\hmac.key was not checked for group/other access. Verify its ACL yourself.
+[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\env\hmac.key was not checked for group/other access. Verify its ACL yourself.
+[guardian] steps/sessionStart session=09719b0b req=dd55fe78
+[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\env\hmac.key was not checked for group/other access. Verify its ACL yourself.
+[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\env\hmac.key was not checked for group/other access. Verify its ACL yourself.
+[guardian] -> allow
+[guardian] steps/turnStart session=09719b0b req=102effaa
+[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\env\hmac.key was not checked for group/other access. Verify its ACL yourself.
+[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\env\hmac.key was not checked for group/other access. Verify its ACL yourself.
+[guardian] -> allow
+[guardian] steps/userMessage session=09719b0b req=410b7b59
+[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\env\hmac.key was not checked for group/other access. Verify its ACL yourself.
+[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\env\hmac.key was not checked for group/other access. Verify its ACL yourself.
+[guardian] -> allow
+[guardian] steps/toolCallRequest session=09719b0b req=783210cd
+[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\env\hmac.key was not checked for group/other access. Verify its ACL yourself.
+[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\env\hmac.key was not checked for group/other access. Verify its ACL yourself.
+[guardian] -> deny Report 434 item 7: this tool call is denied by test policy.
+[guardian] steps/agentResponse session=09719b0b req=93aaad98
+[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\env\hmac.key was not checked for group/other access. Verify its ACL yourself.
+[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\env\hmac.key was not checked for group/other access. Verify its ACL yourself.
+[guardian] -> allow
+[guardian] steps/turnEnd session=09719b0b req=18dfc4a4
+[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\env\hmac.key was not checked for group/other access. Verify its ACL yourself.
+[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\env\hmac.key was not checked for group/other access. Verify its ACL yourself.
+[guardian] -> allow
+[guardian] steps/sessionEnd session=09719b0b req=0299cc14
+[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\env\hmac.key was not checked for group/other access. Verify its ACL yourself.
+[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\env\hmac.key was not checked for group/other access. Verify its ACL yourself.
+[guardian] -> allow

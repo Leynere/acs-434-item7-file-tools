@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "approver": {
+      "command": "<HOME>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "args": [
+        "<REPORT>\\scripts\\approver_mcp.py"
+      ],
+      "env": {
+        "APPROVER": "allow",
+        "APPROVER_LOG": "<REPORT>\\runs\\Grep-ask-request-approve-allow\\run1\\approver.jsonl"
+      }
+    }
+  }
+}

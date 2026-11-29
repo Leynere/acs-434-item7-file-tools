@@ -1,0 +1,197 @@
+[
+  {
+    "case": "GrepFiles-modify-request-approve-allow",
+    "run": 1,
+    "claude_exit": 0,
+    "duration_s": 3.8,
+    "request_reached_guardian": 1,
+    "result_reached_guardian": 1,
+    "request_verdict": [
+      "modify"
+    ],
+    "result_verdict": [
+      "allow"
+    ],
+    "tool_effect_on_disk": null,
+    "audit_events": [],
+    "guardian_killed": false,
+    "guardian_log_tail": [
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallRequest session=85a40034 req=783210cd",
+      "[guardian] -> modify",
+      "[guardian] steps/toolCallResult session=85a40034 req=5274201b",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow"
+    ],
+    "tools_offered": [
+      "Agent",
+      "AskUserQuestion",
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Read",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "Skill",
+      "ToolSearch",
+      "Workflow",
+      "DeferredToolPlaceholder",
+      "Write"
+    ],
+    "hook_text_sent_with_result": [],
+    "approver_prompts": [
+      {
+        "tool": "Grep",
+        "input": {
+          "pattern": "NOMATCH-POLICY",
+          "path": "<REPORT>\\project\\work"
+        },
+        "answer": "allow"
+      }
+    ],
+    "claude_binary_version": null,
+    "model_got_tool_result": true,
+    "model_saw_real_output_marker": false,
+    "model_saw_replacement": false,
+    "model_tool_result_is_error": false,
+    "model_tool_result_text": "No files found",
+    "model_final_answer": "Done.",
+    "real_model_calls": null
+  },
+  {
+    "case": "GrepFiles-modify-request-approve-allow",
+    "run": 2,
+    "claude_exit": 0,
+    "duration_s": 3.8,
+    "request_reached_guardian": 1,
+    "result_reached_guardian": 1,
+    "request_verdict": [
+      "modify"
+    ],
+    "result_verdict": [
+      "allow"
+    ],
+    "tool_effect_on_disk": null,
+    "audit_events": [],
+    "guardian_killed": false,
+    "guardian_log_tail": [
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallRequest session=4793a36f req=783210cd",
+      "[guardian] -> modify",
+      "[guardian] steps/toolCallResult session=4793a36f req=cb4e8c31",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow"
+    ],
+    "tools_offered": [
+      "Agent",
+      "AskUserQuestion",
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Read",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "Skill",
+      "ToolSearch",
+      "Workflow",
+      "DeferredToolPlaceholder",
+      "Write"
+    ],
+    "hook_text_sent_with_result": [],
+    "approver_prompts": [
+      {
+        "tool": "Grep",
+        "input": {
+          "pattern": "NOMATCH-POLICY",
+          "path": "<REPORT>\\project\\work"
+        },
+        "answer": "allow"
+      }
+    ],
+    "claude_binary_version": null,
+    "model_got_tool_result": true,
+    "model_saw_real_output_marker": false,
+    "model_saw_replacement": false,
+    "model_tool_result_is_error": false,
+    "model_tool_result_text": "No files found",
+    "model_final_answer": "Done.",
+    "real_model_calls": null
+  },
+  {
+    "case": "GrepFiles-modify-request-approve-allow",
+    "run": 3,
+    "claude_exit": 0,
+    "duration_s": 3.9,
+    "request_reached_guardian": 1,
+    "result_reached_guardian": 1,
+    "request_verdict": [
+      "modify"
+    ],
+    "result_verdict": [
+      "allow"
+    ],
+    "tool_effect_on_disk": null,
+    "audit_events": [],
+    "guardian_killed": false,
+    "guardian_log_tail": [
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallRequest session=5b3e2103 req=783210cd",
+      "[guardian] -> modify",
+      "[guardian] steps/toolCallResult session=5b3e2103 req=34ad9ed7",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow"
+    ],
+    "tools_offered": [
+      "Agent",
+      "AskUserQuestion",
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Read",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "Skill",
+      "ToolSearch",
+      "Workflow",
+      "DeferredToolPlaceholder",
+      "Write"
+    ],
+    "hook_text_sent_with_result": [],
+    "approver_prompts": [
+      {
+        "tool": "Grep",
+        "input": {
+          "pattern": "NOMATCH-POLICY",
+          "path": "<REPORT>\\project\\work"
+        },
+        "answer": "allow"
+      }
+    ],
+    "claude_binary_version": null,
+    "model_got_tool_result": true,
+    "model_saw_real_output_marker": false,
+    "model_saw_replacement": false,
+    "model_tool_result_is_error": false,
+    "model_tool_result_text": "No files found",
+    "model_final_answer": "Done.",
+    "real_model_calls": null
+  }
+]

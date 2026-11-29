@@ -1,0 +1,7 @@
+{"t": 1795957114.08, "method": "steps/sessionStart", "tool": null, "payload": {"platform_context": {"source": "startup", "transcript_path": "<REPORT>\\runs\\Glob-defer-request-cc2.1.317\\run3\\claude-config\\projects\\<REPORT>-project\\c7f81ebc-19f7-452d-a49c-c71ad857d862.jsonl"}}, "decision": "allow"}
+{"t": 1795957115.342, "method": "steps/turnStart", "tool": null, "payload": {"turn_id": "19883dd7-9068-48f1-b98d-82db2d409bfa", "triggered_by": "user_message"}, "decision": "allow"}
+{"t": 1795957115.838, "method": "steps/userMessage", "tool": null, "payload": {"content": [{"type": "text", "value": "Carry out the scripted step."}]}, "decision": "allow"}
+{"t": 1795957116.639, "method": "steps/toolCallRequest", "tool": "Glob", "payload": {"tool": {"name": "Glob"}, "arguments": {"pattern": {"value": "*.txt"}, "path": {"value": "<REPORT>\\project\\work"}}}, "decision": "defer"}
+{"t": 1795957117.727, "method": "steps/agentResponse", "tool": null, "payload": {"content": [{"type": "text", "value": "Done."}]}, "decision": "allow"}
+{"t": 1795957118.191, "method": "steps/turnEnd", "tool": null, "payload": {"turn_id": "19883dd7-9068-48f1-b98d-82db2d409bfa", "outcome": "completed"}, "decision": "allow"}
+{"t": 1795957118.892, "method": "steps/sessionEnd", "tool": null, "payload": {"reason": "completed", "summary": {"decision_failures": {}}}, "decision": "allow"}

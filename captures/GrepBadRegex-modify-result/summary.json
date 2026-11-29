@@ -1,0 +1,182 @@
+[
+  {
+    "case": "GrepBadRegex-modify-result",
+    "run": 1,
+    "claude_exit": 0,
+    "duration_s": 3.7,
+    "request_reached_guardian": 1,
+    "result_reached_guardian": 1,
+    "request_verdict": [
+      "allow"
+    ],
+    "result_verdict": [
+      "modify"
+    ],
+    "tool_effect_on_disk": null,
+    "audit_events": [
+      "modify_unsupported",
+      "unenforceable_decision"
+    ],
+    "guardian_killed": false,
+    "guardian_log_tail": [
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallRequest session=5e6f20e1 req=783210cd",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallResult session=5e6f20e1 req=a998ab38",
+      "[guardian] -> modify",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow"
+    ],
+    "tools_offered": [
+      "Agent",
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Read",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "Skill",
+      "ToolSearch",
+      "Workflow",
+      "DeferredToolPlaceholder",
+      "Write"
+    ],
+    "hook_text_sent_with_result": [
+      "PostToolUseFailure:Grep hook additional context: ACS Guardian decision on this failed tool result (modify): Report 434 item 7: this tool result is replaced by test policy."
+    ],
+    "approver_prompts": [],
+    "claude_binary_version": null,
+    "model_got_tool_result": true,
+    "model_saw_real_output_marker": true,
+    "model_saw_replacement": false,
+    "model_tool_result_is_error": true,
+    "model_tool_result_text": "Search failed \u2014 ripgrep rejected the pattern, glob, or file type without searching:\nrg: regex parse error:\n    (?:([)\n        ^\nerror: unclosed character class",
+    "model_final_answer": "Done.",
+    "real_model_calls": null
+  },
+  {
+    "case": "GrepBadRegex-modify-result",
+    "run": 2,
+    "claude_exit": 0,
+    "duration_s": 3.8,
+    "request_reached_guardian": 1,
+    "result_reached_guardian": 1,
+    "request_verdict": [
+      "allow"
+    ],
+    "result_verdict": [
+      "modify"
+    ],
+    "tool_effect_on_disk": null,
+    "audit_events": [
+      "modify_unsupported",
+      "unenforceable_decision"
+    ],
+    "guardian_killed": false,
+    "guardian_log_tail": [
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallRequest session=ea6523e8 req=783210cd",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallResult session=ea6523e8 req=2cf2294b",
+      "[guardian] -> modify",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow"
+    ],
+    "tools_offered": [
+      "Agent",
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Read",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "Skill",
+      "ToolSearch",
+      "Workflow",
+      "DeferredToolPlaceholder",
+      "Write"
+    ],
+    "hook_text_sent_with_result": [
+      "PostToolUseFailure:Grep hook additional context: ACS Guardian decision on this failed tool result (modify): Report 434 item 7: this tool result is replaced by test policy."
+    ],
+    "approver_prompts": [],
+    "claude_binary_version": null,
+    "model_got_tool_result": true,
+    "model_saw_real_output_marker": true,
+    "model_saw_replacement": false,
+    "model_tool_result_is_error": true,
+    "model_tool_result_text": "Search failed \u2014 ripgrep rejected the pattern, glob, or file type without searching:\nrg: regex parse error:\n    (?:([)\n        ^\nerror: unclosed character class",
+    "model_final_answer": "Done.",
+    "real_model_calls": null
+  },
+  {
+    "case": "GrepBadRegex-modify-result",
+    "run": 3,
+    "claude_exit": 0,
+    "duration_s": 3.7,
+    "request_reached_guardian": 1,
+    "result_reached_guardian": 1,
+    "request_verdict": [
+      "allow"
+    ],
+    "result_verdict": [
+      "modify"
+    ],
+    "tool_effect_on_disk": null,
+    "audit_events": [
+      "modify_unsupported",
+      "unenforceable_decision"
+    ],
+    "guardian_killed": false,
+    "guardian_log_tail": [
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallRequest session=9422cf67 req=783210cd",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallResult session=9422cf67 req=fc1a8cce",
+      "[guardian] -> modify",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow"
+    ],
+    "tools_offered": [
+      "Agent",
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Read",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "Skill",
+      "ToolSearch",
+      "Workflow",
+      "DeferredToolPlaceholder",
+      "Write"
+    ],
+    "hook_text_sent_with_result": [
+      "PostToolUseFailure:Grep hook additional context: ACS Guardian decision on this failed tool result (modify): Report 434 item 7: this tool result is replaced by test policy."
+    ],
+    "approver_prompts": [],
+    "claude_binary_version": null,
+    "model_got_tool_result": true,
+    "model_saw_real_output_marker": true,
+    "model_saw_replacement": false,
+    "model_tool_result_is_error": true,
+    "model_tool_result_text": "Search failed \u2014 ripgrep rejected the pattern, glob, or file type without searching:\nrg: regex parse error:\n    (?:([)\n        ^\nerror: unclosed character class",
+    "model_final_answer": "Done.",
+    "real_model_calls": null
+  }
+]

@@ -1,0 +1,4 @@
+ACS_AUDIT {"acs_audit_event": "unenforceable_decision", "decision": "deny", "hook": "PostToolUseFailure", "reason": "ACS adapter: refused (response_signature_invalid)", "timestamp": "2026-11-29T14:20:16.466Z", "tool": "Grep"}
+
+ACS_AUDIT {"acs_audit_event": "guardian_refusal_fail_closed", "cause": "response_signature_invalid", "failure_class": "signature_invalid", "hook": "PostToolUseFailure", "posture": "fail_closed", "session_id": "d36bf3e9-805b-4774-98c5-302134abc697", "timestamp": "2026-11-29T14:20:16.466Z"}
+

@@ -1,0 +1,13 @@
+{
+  "files": [
+    "credentials-EXAMPLE.txt",
+    "nb.ipynb",
+    "seed.txt"
+  ],
+  "seed.txt": "WRITE-UPDATE-MARKER\n",
+  "notes.txt": null,
+  "nb.ipynb source": [
+    "print('NB-OLD')"
+  ],
+  "protected file written": false
+}

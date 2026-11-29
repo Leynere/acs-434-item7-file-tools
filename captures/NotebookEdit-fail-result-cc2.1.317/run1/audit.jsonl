@@ -1,0 +1,12 @@
+ACS_AUDIT {"acs_audit_event": "unenforceable_decision", "hook": "PostToolUse", "reason": "ACS adapter: decision-failure (transport_failure)", "timestamp": "2026-11-29T13:24:37.752Z", "tool": "NotebookEdit"}
+
+ACS_AUDIT {"acs_audit_event": "decision_failure_fail_closed", "cause": "transport_failure", "error": "<urlopen error [WinError 10061] Aucune connexion n\u2019a pu \u00eatre \u00e9tablie car l\u2019ordinateur cible l\u2019a express\u00e9ment refus\u00e9e>", "failure_class": "unreachable", "hook": "PostToolUse", "method": "steps/toolCallResult", "posture": "fail_closed", "request_id": "ad17ee93-bce2-4264-a3f3-5d6bfb1c42f8", "session_id": "2a7fc245-4e18-4172-b0ba-92f25ab93220", "timestamp": "2026-11-29T13:24:37.752Z"}
+
+ACS_AUDIT {"acs_audit_event": "decision_failure_fail_closed", "cause": "transport_failure", "error": "<urlopen error [WinError 10061] Aucune connexion n\u2019a pu \u00eatre \u00e9tablie car l\u2019ordinateur cible l\u2019a express\u00e9ment refus\u00e9e>", "failure_class": "unreachable", "hook": "Stop", "method": "steps/agentResponse", "posture": "fail_closed", "request_id": "0836c6a2-1cd5-426c-aa0c-f14014e77a42", "session_id": "2a7fc245-4e18-4172-b0ba-92f25ab93220", "timestamp": "2026-11-29T13:24:40.111Z"}
+
+ACS_AUDIT {"acs_audit_event": "unenforceable_decision", "hook": "Stop", "reason": "ACS adapter: decision-failure (transport_failure)", "timestamp": "2026-11-29T13:24:42.167Z"}
+
+ACS_AUDIT {"acs_audit_event": "decision_failure_fail_closed", "cause": "transport_failure", "error": "<urlopen error [WinError 10061] Aucune connexion n\u2019a pu \u00eatre \u00e9tablie car l\u2019ordinateur cible l\u2019a express\u00e9ment refus\u00e9e>", "failure_class": "unreachable", "hook": "Stop", "method": "steps/turnEnd", "posture": "fail_closed", "request_id": "23f3aca3-af13-48c4-aa6e-675c1dee7838", "session_id": "2a7fc245-4e18-4172-b0ba-92f25ab93220", "timestamp": "2026-11-29T13:24:42.167Z"}
+
+ACS_AUDIT {"acs_audit_event": "decision_failure_fail_closed", "cause": "transport_failure", "error": "<urlopen error [WinError 10061] Aucune connexion n\u2019a pu \u00eatre \u00e9tablie car l\u2019ordinateur cible l\u2019a express\u00e9ment refus\u00e9e>", "failure_class": "unreachable", "hook": "SessionEnd", "method": "steps/sessionEnd", "posture": "fail_closed", "request_id": "e6584ec5-508f-40d1-86be-8f4d04963350", "session_id": "2a7fc245-4e18-4172-b0ba-92f25ab93220", "timestamp": "2026-11-29T13:24:44.523Z"}
+

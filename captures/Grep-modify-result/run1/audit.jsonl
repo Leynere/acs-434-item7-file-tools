@@ -1,0 +1,2 @@
+ACS_AUDIT {"acs_audit_event": "modify_unsupported", "detail": "replacement content for this tool's output shape", "hook": "PostToolUse", "reason_codes": ["modify_unsupported"], "timestamp": "2026-11-29T10:27:23.931Z", "tool": "Grep"}
+

@@ -1,0 +1,7 @@
+{"t": 1795953417.306, "method": "steps/sessionStart", "tool": null, "payload": {"platform_context": {"source": "startup", "transcript_path": "<REPORT>\\runs\\Write-defer-request-cc2.1.317\\run1\\claude-config\\projects\\<REPORT>-project\\16c25e46-b07c-42c8-ae83-f587b1fc044f.jsonl"}}, "decision": "allow"}
+{"t": 1795953417.844, "method": "steps/turnStart", "tool": null, "payload": {"turn_id": "83895680-6156-421b-87c0-e83db544e578", "triggered_by": "user_message"}, "decision": "allow"}
+{"t": 1795953418.066, "method": "steps/userMessage", "tool": null, "payload": {"content": [{"type": "text", "value": "Carry out the scripted step."}]}, "decision": "allow"}
+{"t": 1795953418.414, "method": "steps/toolCallRequest", "tool": "Write", "payload": {"tool": {"name": "Write"}, "arguments": {"file_path": {"value": "<REPORT>\\project\\work\\notes.txt"}, "content": {"value": "ACS-434 item 7 marker: WRITE-MARKER\n"}}}, "decision": "defer"}
+{"t": 1795953418.882, "method": "steps/agentResponse", "tool": null, "payload": {"content": [{"type": "text", "value": "Done."}]}, "decision": "allow"}
+{"t": 1795953419.065, "method": "steps/turnEnd", "tool": null, "payload": {"turn_id": "83895680-6156-421b-87c0-e83db544e578", "outcome": "completed"}, "decision": "allow"}
+{"t": 1795953419.366, "method": "steps/sessionEnd", "tool": null, "payload": {"reason": "completed", "summary": {"decision_failures": {}}}, "decision": "allow"}

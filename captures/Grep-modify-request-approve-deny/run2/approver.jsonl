@@ -1,0 +1,1 @@
+{"t": 1795952215.941, "prompt": {"tool_name": "Grep", "input": {"pattern": "NOMATCH-POLICY", "path": "<REPORT>\\project\\work", "output_mode": "content"}, "tool_use_id": "toolu_item7_0"}, "answer": {"behavior": "deny", "message": "Report 434 item 7: the test approver declined."}}

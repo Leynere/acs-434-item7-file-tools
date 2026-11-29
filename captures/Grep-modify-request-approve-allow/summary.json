@@ -1,0 +1,200 @@
+[
+  {
+    "case": "Grep-modify-request-approve-allow",
+    "run": 1,
+    "claude_exit": 0,
+    "duration_s": 3.8,
+    "request_reached_guardian": 1,
+    "result_reached_guardian": 1,
+    "request_verdict": [
+      "modify"
+    ],
+    "result_verdict": [
+      "allow"
+    ],
+    "tool_effect_on_disk": null,
+    "audit_events": [],
+    "guardian_killed": false,
+    "guardian_log_tail": [
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallRequest session=0c390f51 req=783210cd",
+      "[guardian] -> modify",
+      "[guardian] steps/toolCallResult session=0c390f51 req=63bb911f",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow"
+    ],
+    "tools_offered": [
+      "Agent",
+      "AskUserQuestion",
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Read",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "Skill",
+      "ToolSearch",
+      "Workflow",
+      "DeferredToolPlaceholder",
+      "Write"
+    ],
+    "hook_text_sent_with_result": [],
+    "approver_prompts": [
+      {
+        "tool": "Grep",
+        "input": {
+          "pattern": "NOMATCH-POLICY",
+          "path": "<REPORT>\\project\\work",
+          "output_mode": "content"
+        },
+        "answer": "allow"
+      }
+    ],
+    "claude_binary_version": null,
+    "model_got_tool_result": true,
+    "model_saw_real_output_marker": false,
+    "model_saw_replacement": false,
+    "model_tool_result_is_error": false,
+    "model_tool_result_text": "No matches found",
+    "model_final_answer": "Done.",
+    "real_model_calls": null
+  },
+  {
+    "case": "Grep-modify-request-approve-allow",
+    "run": 2,
+    "claude_exit": 0,
+    "duration_s": 3.7,
+    "request_reached_guardian": 1,
+    "result_reached_guardian": 1,
+    "request_verdict": [
+      "modify"
+    ],
+    "result_verdict": [
+      "allow"
+    ],
+    "tool_effect_on_disk": null,
+    "audit_events": [],
+    "guardian_killed": false,
+    "guardian_log_tail": [
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallRequest session=83fc6fbc req=783210cd",
+      "[guardian] -> modify",
+      "[guardian] steps/toolCallResult session=83fc6fbc req=83bd4d3f",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow"
+    ],
+    "tools_offered": [
+      "Agent",
+      "AskUserQuestion",
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Read",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "Skill",
+      "ToolSearch",
+      "Workflow",
+      "DeferredToolPlaceholder",
+      "Write"
+    ],
+    "hook_text_sent_with_result": [],
+    "approver_prompts": [
+      {
+        "tool": "Grep",
+        "input": {
+          "pattern": "NOMATCH-POLICY",
+          "path": "<REPORT>\\project\\work",
+          "output_mode": "content"
+        },
+        "answer": "allow"
+      }
+    ],
+    "claude_binary_version": null,
+    "model_got_tool_result": true,
+    "model_saw_real_output_marker": false,
+    "model_saw_replacement": false,
+    "model_tool_result_is_error": false,
+    "model_tool_result_text": "No matches found",
+    "model_final_answer": "Done.",
+    "real_model_calls": null
+  },
+  {
+    "case": "Grep-modify-request-approve-allow",
+    "run": 3,
+    "claude_exit": 0,
+    "duration_s": 3.8,
+    "request_reached_guardian": 1,
+    "result_reached_guardian": 1,
+    "request_verdict": [
+      "modify"
+    ],
+    "result_verdict": [
+      "allow"
+    ],
+    "tool_effect_on_disk": null,
+    "audit_events": [],
+    "guardian_killed": false,
+    "guardian_log_tail": [
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallRequest session=0959d1c0 req=783210cd",
+      "[guardian] -> modify",
+      "[guardian] steps/toolCallResult session=0959d1c0 req=a0a3ede2",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow"
+    ],
+    "tools_offered": [
+      "Agent",
+      "AskUserQuestion",
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Read",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "Skill",
+      "ToolSearch",
+      "Workflow",
+      "DeferredToolPlaceholder",
+      "Write"
+    ],
+    "hook_text_sent_with_result": [],
+    "approver_prompts": [
+      {
+        "tool": "Grep",
+        "input": {
+          "pattern": "NOMATCH-POLICY",
+          "path": "<REPORT>\\project\\work",
+          "output_mode": "content"
+        },
+        "answer": "allow"
+      }
+    ],
+    "claude_binary_version": null,
+    "model_got_tool_result": true,
+    "model_saw_real_output_marker": false,
+    "model_saw_replacement": false,
+    "model_tool_result_is_error": false,
+    "model_tool_result_text": "No matches found",
+    "model_final_answer": "Done.",
+    "real_model_calls": null
+  }
+]

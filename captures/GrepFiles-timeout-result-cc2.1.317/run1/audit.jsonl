@@ -1,0 +1,2 @@
+ACS_AUDIT {"acs_audit_event": "decision_failure_fail_closed", "cause": "decision_timeout", "error": "no complete response within 2s", "failure_class": "timeout", "hook": "PostToolUse", "method": "steps/toolCallResult", "posture": "fail_closed", "request_id": "802f7d48-9244-443a-a7e0-89684a5b53c4", "session_id": "1c418c58-7fbe-4d58-b9c2-347540e21488", "timestamp": "2026-11-29T14:40:45.956Z"}
+

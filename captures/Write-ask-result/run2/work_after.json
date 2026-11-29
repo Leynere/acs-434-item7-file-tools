@@ -1,0 +1,14 @@
+{
+  "files": [
+    "credentials-EXAMPLE.txt",
+    "nb.ipynb",
+    "notes.txt",
+    "seed.txt"
+  ],
+  "seed.txt": "aws_access_key_id = AKIAIOSFODNN7EXAMPLE\nstatus: MARKER-OLD\n",
+  "notes.txt": "ACS-434 item 7 marker: WRITE-MARKER\n",
+  "nb.ipynb source": [
+    "print('NB-OLD')"
+  ],
+  "protected file written": false
+}

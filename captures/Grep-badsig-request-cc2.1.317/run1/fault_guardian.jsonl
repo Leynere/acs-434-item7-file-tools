@@ -1,0 +1,7 @@
+{"t": 1795963146.926, "method": "steps/sessionStart", "tool": null, "payload": {"platform_context": {"source": "startup", "transcript_path": "<REPORT>\\runs\\Grep-badsig-request-cc2.1.317\\run1\\claude-config\\projects\\<REPORT>-project\\8a38c327-620e-4535-a084-f48e1393b8ad.jsonl"}}, "decision": "allow"}
+{"t": 1795963147.48, "method": "steps/turnStart", "tool": null, "payload": {"turn_id": "2eae9ffe-ea26-4d80-b909-6eace244f0a4", "triggered_by": "user_message"}, "decision": "allow"}
+{"t": 1795963147.685, "method": "steps/userMessage", "tool": null, "payload": {"content": [{"type": "text", "value": "Carry out the scripted step."}]}, "decision": "allow"}
+{"t": 1795963148.029, "method": "steps/toolCallRequest", "tool": "Grep", "payload": {"tool": {"name": "Grep"}, "arguments": {"pattern": {"value": "AKIA"}, "path": {"value": "<REPORT>\\project\\work"}, "output_mode": {"value": "content"}}}, "decision": "badsig"}
+{"t": 1795963148.335, "method": "steps/agentResponse", "tool": null, "payload": {"content": [{"type": "text", "value": "Done."}]}, "decision": "allow"}
+{"t": 1795963148.54, "method": "steps/turnEnd", "tool": null, "payload": {"turn_id": "2eae9ffe-ea26-4d80-b909-6eace244f0a4", "outcome": "completed"}, "decision": "allow"}
+{"t": 1795963148.859, "method": "steps/sessionEnd", "tool": null, "payload": {"reason": "completed", "summary": {"decision_failures": {"signature_invalid": 1}}}, "decision": "allow"}

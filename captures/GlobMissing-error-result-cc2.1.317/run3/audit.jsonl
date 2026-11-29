@@ -1,0 +1,4 @@
+ACS_AUDIT {"acs_audit_event": "unenforceable_decision", "decision": "deny", "hook": "PostToolUseFailure", "reason": "ACS adapter: decision-failure (internal_error_response)", "timestamp": "2026-11-29T14:53:01.518Z", "tool": "Glob"}
+
+ACS_AUDIT {"acs_audit_event": "decision_failure_fail_closed", "cause": "internal_error_response", "error_code": -32603, "error_message": "Internal error", "failure_class": "guardian_error", "hook": "PostToolUseFailure", "method": "steps/toolCallResult", "posture": "fail_closed", "request_id": "f31a8644-c418-40a7-8519-8fa42e3db22d", "session_id": "a03a7537-9ac2-4fd6-9925-94b6e75bdda8", "timestamp": "2026-11-29T14:53:01.518Z"}
+

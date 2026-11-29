@@ -1,0 +1,1 @@
+{"t": 1795952309.813, "prompt": {"tool_name": "Glob", "input": {"pattern": "*.txt", "path": "<REPORT>\\project\\work"}, "tool_use_id": "toolu_item7_0"}, "answer": {"behavior": "deny", "message": "Report 434 item 7: the test approver declined."}}

@@ -1,0 +1,4 @@
+ACS_AUDIT {"acs_audit_event": "unenforceable_decision", "decision": "deny", "hook": "PostToolUseFailure", "reason": "ACS adapter: refused (malformed_response)", "timestamp": "2026-11-29T14:49:05.861Z", "tool": "Grep"}
+
+ACS_AUDIT {"acs_audit_event": "guardian_refusal_fail_closed", "cause": "malformed_response", "failure_class": "malformed_response", "hook": "PostToolUseFailure", "method": "steps/toolCallResult", "posture": "fail_closed", "problem": "decision: 'maybe' is not one of ['allow', 'deny', 'modify', 'ask', 'defer']", "request_id": "ed47450f-73d0-41bb-a1d3-184565dee4b0", "session_id": "4fd01d74-4456-4fad-9037-fea4eee01b99", "timestamp": "2026-11-29T14:49:05.861Z"}
+

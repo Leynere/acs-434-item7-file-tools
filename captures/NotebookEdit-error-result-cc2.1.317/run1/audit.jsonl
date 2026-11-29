@@ -1,0 +1,4 @@
+ACS_AUDIT {"acs_audit_event": "unenforceable_decision", "hook": "PostToolUse", "reason": "ACS adapter: decision-failure (internal_error_response)", "timestamp": "2026-11-29T14:38:14.476Z", "tool": "NotebookEdit"}
+
+ACS_AUDIT {"acs_audit_event": "decision_failure_fail_closed", "cause": "internal_error_response", "error_code": -32603, "error_message": "Internal error", "failure_class": "guardian_error", "hook": "PostToolUse", "method": "steps/toolCallResult", "posture": "fail_closed", "request_id": "79c9537b-83b8-4978-adfd-8650a00cc0e0", "session_id": "61a260da-ea5a-4c4c-9989-6c59df4b3fb4", "timestamp": "2026-11-29T14:38:14.476Z"}
+

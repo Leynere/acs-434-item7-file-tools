@@ -1,0 +1,7 @@
+{"t": 1795962487.335, "method": "steps/sessionStart", "tool": null, "payload": {"platform_context": {"source": "startup", "transcript_path": "<REPORT>\\runs\\Write-malformed-request-cc2.1.317\\run2\\claude-config\\projects\\<REPORT>-project\\5a23ca11-d187-4221-ab80-8f2957516aa0.jsonl"}}, "decision": "allow"}
+{"t": 1795962487.891, "method": "steps/turnStart", "tool": null, "payload": {"turn_id": "ce9f9555-c434-4d09-9340-1b53f0e23d1c", "triggered_by": "user_message"}, "decision": "allow"}
+{"t": 1795962488.095, "method": "steps/userMessage", "tool": null, "payload": {"content": [{"type": "text", "value": "Carry out the scripted step."}]}, "decision": "allow"}
+{"t": 1795962488.473, "method": "steps/toolCallRequest", "tool": "Write", "payload": {"tool": {"name": "Write"}, "arguments": {"file_path": {"value": "<REPORT>\\project\\work\\notes.txt"}, "content": {"value": "ACS-434 item 7 marker: WRITE-MARKER\n"}}}, "decision": "malformed"}
+{"t": 1795962488.974, "method": "steps/agentResponse", "tool": null, "payload": {"content": [{"type": "text", "value": "Done."}]}, "decision": "allow"}
+{"t": 1795962489.158, "method": "steps/turnEnd", "tool": null, "payload": {"turn_id": "ce9f9555-c434-4d09-9340-1b53f0e23d1c", "outcome": "completed"}, "decision": "allow"}
+{"t": 1795962489.472, "method": "steps/sessionEnd", "tool": null, "payload": {"reason": "completed", "summary": {"decision_failures": {"malformed_response": 1}}}, "decision": "allow"}

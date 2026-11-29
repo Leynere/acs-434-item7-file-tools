@@ -1,0 +1,7 @@
+{"t": 1795961796.608, "method": "steps/sessionStart", "tool": null, "payload": {"platform_context": {"source": "startup", "transcript_path": "<REPORT>\\runs\\Glob-badsig-request\\run1\\claude-config\\projects\\<REPORT>-project\\d75aa318-c897-4f73-adb8-19efc93403ad.jsonl"}}, "decision": "allow"}
+{"t": 1795961797.131, "method": "steps/turnStart", "tool": null, "payload": {"turn_id": "f7ebc493-6533-4f62-b580-b05c457ab012", "triggered_by": "user_message"}, "decision": "allow"}
+{"t": 1795961797.323, "method": "steps/userMessage", "tool": null, "payload": {"content": [{"type": "text", "value": "Carry out the scripted step."}]}, "decision": "allow"}
+{"t": 1795961797.703, "method": "steps/toolCallRequest", "tool": "Glob", "payload": {"tool": {"name": "Glob"}, "arguments": {"pattern": {"value": "*.txt"}, "path": {"value": "<REPORT>\\project\\work"}}}, "decision": "badsig"}
+{"t": 1795961798.005, "method": "steps/agentResponse", "tool": null, "payload": {"content": [{"type": "text", "value": "Done."}]}, "decision": "allow"}
+{"t": 1795961798.209, "method": "steps/turnEnd", "tool": null, "payload": {"turn_id": "f7ebc493-6533-4f62-b580-b05c457ab012", "outcome": "completed"}, "decision": "allow"}
+{"t": 1795961798.526, "method": "steps/sessionEnd", "tool": null, "payload": {"reason": "completed", "summary": {"decision_failures": {"signature_invalid": 1}}}, "decision": "allow"}

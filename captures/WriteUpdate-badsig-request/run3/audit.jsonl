@@ -1,0 +1,2 @@
+ACS_AUDIT {"acs_audit_event": "guardian_refusal_fail_closed", "cause": "response_signature_invalid", "failure_class": "signature_invalid", "hook": "PreToolUse", "posture": "fail_closed", "session_id": "3b27ff96-7ffc-4922-b578-c8d8ac3c9566", "timestamp": "2026-11-29T14:01:43.924Z"}
+

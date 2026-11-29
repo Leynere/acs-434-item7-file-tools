@@ -1,0 +1,1 @@
+{"t": 1795952265.097, "prompt": {"tool_name": "Grep", "input": {"pattern": "NOMATCH-POLICY", "path": "<REPORT>\\project\\work"}, "tool_use_id": "toolu_item7_0"}, "answer": {"behavior": "allow", "updatedInput": {"pattern": "NOMATCH-POLICY", "path": "<REPORT>\\project\\work"}}}

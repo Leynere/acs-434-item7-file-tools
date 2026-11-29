@@ -1,0 +1,8 @@
+{"t": 1795963853.468, "method": "steps/sessionStart", "tool": null, "payload": {"platform_context": {"source": "startup", "transcript_path": "<REPORT>\\runs\\GlobMissing-defer-result-cc2.1.317\\run1\\claude-config\\projects\\<REPORT>-project\\b109c7ea-bbd8-4efe-ac0d-318701fafdd2.jsonl"}}, "decision": "allow"}
+{"t": 1795963853.991, "method": "steps/turnStart", "tool": null, "payload": {"turn_id": "489d859c-496f-40dd-8aa4-9053300908b7", "triggered_by": "user_message"}, "decision": "allow"}
+{"t": 1795963854.196, "method": "steps/userMessage", "tool": null, "payload": {"content": [{"type": "text", "value": "Carry out the scripted step."}]}, "decision": "allow"}
+{"t": 1795963854.544, "method": "steps/toolCallRequest", "tool": "Glob", "payload": {"tool": {"name": "Glob"}, "arguments": {"pattern": {"value": "*.txt"}, "path": {"value": "<REPORT>\\project\\work\\missing-dir"}}}, "decision": "allow"}
+{"t": 1795963855.052, "method": "steps/toolCallResult", "tool": "Glob", "payload": {"tool": {"name": "Glob"}, "exit_status": "failure", "outputs": [{"value": "Directory does not exist: <REPORT>\\project\\work\\missing-dir. Note: your current working directory is <REPORT>\\project."}], "request_id_ref": "783210cd-f1d4-5bfd-b9b3-477640b3c07c", "duration_ms": 3}, "decision": "defer"}
+{"t": 1795963855.542, "method": "steps/agentResponse", "tool": null, "payload": {"content": [{"type": "text", "value": "Done."}]}, "decision": "allow"}
+{"t": 1795963855.747, "method": "steps/turnEnd", "tool": null, "payload": {"turn_id": "489d859c-496f-40dd-8aa4-9053300908b7", "outcome": "completed"}, "decision": "allow"}
+{"t": 1795963856.05, "method": "steps/sessionEnd", "tool": null, "payload": {"reason": "completed", "summary": {"decision_failures": {}}}, "decision": "allow"}

@@ -1,0 +1,197 @@
+[
+  {
+    "case": "Write-modify-request-approve-allow",
+    "run": 1,
+    "claude_exit": 0,
+    "duration_s": 3.9,
+    "request_reached_guardian": 1,
+    "result_reached_guardian": 1,
+    "request_verdict": [
+      "modify"
+    ],
+    "result_verdict": [
+      "allow"
+    ],
+    "tool_effect_on_disk": "POLICY-OVERRIDE-CONTENT\n",
+    "audit_events": [],
+    "guardian_killed": false,
+    "guardian_log_tail": [
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallRequest session=da313dca req=783210cd",
+      "[guardian] -> modify",
+      "[guardian] steps/toolCallResult session=da313dca req=1ad62142",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow"
+    ],
+    "tools_offered": [
+      "Agent",
+      "AskUserQuestion",
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Read",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "Skill",
+      "ToolSearch",
+      "Workflow",
+      "DeferredToolPlaceholder",
+      "Write"
+    ],
+    "hook_text_sent_with_result": [],
+    "approver_prompts": [
+      {
+        "tool": "Write",
+        "input": {
+          "file_path": "<REPORT>\\project\\work\\notes.txt",
+          "content": "POLICY-OVERRIDE-CONTENT\n"
+        },
+        "answer": "allow"
+      }
+    ],
+    "claude_binary_version": null,
+    "model_got_tool_result": true,
+    "model_saw_real_output_marker": true,
+    "model_saw_replacement": false,
+    "model_tool_result_is_error": false,
+    "model_tool_result_text": "File created successfully at: <REPORT>\\project\\work\\notes.txt (file state is current in your context \u2014 no need to Read it back)",
+    "model_final_answer": "Done.",
+    "real_model_calls": null
+  },
+  {
+    "case": "Write-modify-request-approve-allow",
+    "run": 2,
+    "claude_exit": 0,
+    "duration_s": 3.8,
+    "request_reached_guardian": 1,
+    "result_reached_guardian": 1,
+    "request_verdict": [
+      "modify"
+    ],
+    "result_verdict": [
+      "allow"
+    ],
+    "tool_effect_on_disk": "POLICY-OVERRIDE-CONTENT\n",
+    "audit_events": [],
+    "guardian_killed": false,
+    "guardian_log_tail": [
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallRequest session=3ef19d93 req=783210cd",
+      "[guardian] -> modify",
+      "[guardian] steps/toolCallResult session=3ef19d93 req=42eaa4be",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow"
+    ],
+    "tools_offered": [
+      "Agent",
+      "AskUserQuestion",
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Read",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "Skill",
+      "ToolSearch",
+      "Workflow",
+      "DeferredToolPlaceholder",
+      "Write"
+    ],
+    "hook_text_sent_with_result": [],
+    "approver_prompts": [
+      {
+        "tool": "Write",
+        "input": {
+          "file_path": "<REPORT>\\project\\work\\notes.txt",
+          "content": "POLICY-OVERRIDE-CONTENT\n"
+        },
+        "answer": "allow"
+      }
+    ],
+    "claude_binary_version": null,
+    "model_got_tool_result": true,
+    "model_saw_real_output_marker": true,
+    "model_saw_replacement": false,
+    "model_tool_result_is_error": false,
+    "model_tool_result_text": "File created successfully at: <REPORT>\\project\\work\\notes.txt (file state is current in your context \u2014 no need to Read it back)",
+    "model_final_answer": "Done.",
+    "real_model_calls": null
+  },
+  {
+    "case": "Write-modify-request-approve-allow",
+    "run": 3,
+    "claude_exit": 0,
+    "duration_s": 3.8,
+    "request_reached_guardian": 1,
+    "result_reached_guardian": 1,
+    "request_verdict": [
+      "modify"
+    ],
+    "result_verdict": [
+      "allow"
+    ],
+    "tool_effect_on_disk": "POLICY-OVERRIDE-CONTENT\n",
+    "audit_events": [],
+    "guardian_killed": false,
+    "guardian_log_tail": [
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallRequest session=eabc7018 req=783210cd",
+      "[guardian] -> modify",
+      "[guardian] steps/toolCallResult session=eabc7018 req=929d596f",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow"
+    ],
+    "tools_offered": [
+      "Agent",
+      "AskUserQuestion",
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Read",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "Skill",
+      "ToolSearch",
+      "Workflow",
+      "DeferredToolPlaceholder",
+      "Write"
+    ],
+    "hook_text_sent_with_result": [],
+    "approver_prompts": [
+      {
+        "tool": "Write",
+        "input": {
+          "file_path": "<REPORT>\\project\\work\\notes.txt",
+          "content": "POLICY-OVERRIDE-CONTENT\n"
+        },
+        "answer": "allow"
+      }
+    ],
+    "claude_binary_version": null,
+    "model_got_tool_result": true,
+    "model_saw_real_output_marker": true,
+    "model_saw_replacement": false,
+    "model_tool_result_is_error": false,
+    "model_tool_result_text": "File created successfully at: <REPORT>\\project\\work\\notes.txt (file state is current in your context \u2014 no need to Read it back)",
+    "model_final_answer": "Done.",
+    "real_model_calls": null
+  }
+]

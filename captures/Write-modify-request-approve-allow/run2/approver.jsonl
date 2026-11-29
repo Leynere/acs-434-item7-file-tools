@@ -1,0 +1,1 @@
+{"t": 1795952054.432, "prompt": {"tool_name": "Write", "input": {"file_path": "<REPORT>\\project\\work\\notes.txt", "content": "POLICY-OVERRIDE-CONTENT\n"}, "tool_use_id": "toolu_item7_0"}, "answer": {"behavior": "allow", "updatedInput": {"file_path": "<REPORT>\\project\\work\\notes.txt", "content": "POLICY-OVERRIDE-CONTENT\n"}}}

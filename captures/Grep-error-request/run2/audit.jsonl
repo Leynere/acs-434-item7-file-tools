@@ -1,0 +1,2 @@
+ACS_AUDIT {"acs_audit_event": "decision_failure_fail_closed", "cause": "internal_error_response", "error_code": -32603, "error_message": "Internal error", "failure_class": "guardian_error", "hook": "PreToolUse", "method": "steps/toolCallRequest", "posture": "fail_closed", "request_id": "783210cd-f1d4-5bfd-b9b3-477640b3c07c", "session_id": "fa91ffd2-220b-4236-b104-5428967b45e5", "timestamp": "2026-11-29T14:11:55.414Z"}
+

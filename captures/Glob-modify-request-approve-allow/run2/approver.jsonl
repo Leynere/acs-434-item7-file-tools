@@ -1,0 +1,1 @@
+{"t": 1795952331.216, "prompt": {"tool_name": "Glob", "input": {"pattern": "*.policy-none", "path": "<REPORT>\\project\\work"}, "tool_use_id": "toolu_item7_0"}, "answer": {"behavior": "allow", "updatedInput": {"pattern": "*.policy-none", "path": "<REPORT>\\project\\work"}}}

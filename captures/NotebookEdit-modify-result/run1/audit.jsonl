@@ -1,0 +1,4 @@
+ACS_AUDIT {"acs_audit_event": "modify_unsupported", "detail": "replacement content for this tool's output shape", "hook": "PostToolUse", "reason_codes": ["modify_unsupported"], "timestamp": "2026-11-29T13:13:14.941Z", "tool": "NotebookEdit"}
+
+ACS_AUDIT {"acs_audit_event": "unenforceable_decision", "hook": "PostToolUse", "reason": "MODIFY substituted to DENY: Report 434 item 7: this tool result is replaced by test policy.", "timestamp": "2026-11-29T13:13:14.941Z", "tool": "NotebookEdit"}
+

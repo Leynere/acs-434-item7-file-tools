@@ -1,0 +1,2 @@
+ACS_AUDIT {"acs_audit_event": "guardian_refusal_fail_closed", "cause": "malformed_response", "failure_class": "malformed_response", "hook": "PreToolUse", "method": "steps/toolCallRequest", "posture": "fail_closed", "problem": "decision: 'maybe' is not one of ['allow', 'deny', 'modify', 'ask', 'defer']", "request_id": "7638aaa1-ee00-5129-a908-a01dfda466a2", "session_id": "f10c1c9c-43e3-4f85-ac50-61cd60df252e", "timestamp": "2026-11-29T14:06:42.728Z"}
+

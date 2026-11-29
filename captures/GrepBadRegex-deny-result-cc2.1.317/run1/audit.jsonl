@@ -1,0 +1,2 @@
+ACS_AUDIT {"acs_audit_event": "unenforceable_decision", "decision": "deny", "hook": "PostToolUseFailure", "reason": "Report 434 item 7: this tool result is withheld by test policy.", "timestamp": "2026-11-29T14:46:31.267Z", "tool": "Grep"}
+

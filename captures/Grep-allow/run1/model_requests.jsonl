@@ -1,0 +1,2 @@
+{"t": 1795947995.275, "path": "/v1/messages?beta=true", "stream": true, "tools_offered": 14, "answer": "Grep", "answer_text": null, "tool_results_seen": []}
+{"t": 1795947996.399, "path": "/v1/messages?beta=true", "stream": true, "tools_offered": 14, "answer": "text", "answer_text": "Done.", "tool_results_seen": [{"tool_use_id": "toolu_item7_0", "is_error": false, "text": "work\\seed.txt:1:aws_access_key_id = AKIAIOSFODNN7EXAMPLE"}]}

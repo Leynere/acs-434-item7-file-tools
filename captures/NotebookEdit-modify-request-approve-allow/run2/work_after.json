@@ -1,0 +1,11 @@
+{
+  "files": [
+    "credentials-EXAMPLE.txt",
+    "nb.ipynb",
+    "seed.txt"
+  ],
+  "seed.txt": "aws_access_key_id = AKIAIOSFODNN7EXAMPLE\nstatus: MARKER-OLD\n",
+  "notes.txt": null,
+  "nb.ipynb source": "print('NB-POLICY')",
+  "protected file written": false
+}

@@ -1,0 +1,70 @@
+{
+  "case": "NotebookEdit-ask-request-approve-allow",
+  "run": 3,
+  "claude_exit": 0,
+  "duration_s": 6.1,
+  "request_reached_guardian": 1,
+  "result_reached_guardian": 1,
+  "request_verdict": [
+    "ask"
+  ],
+  "result_verdict": [
+    "allow"
+  ],
+  "tool_effect_on_disk": "print('NB-MARKER')",
+  "audit_events": [],
+  "guardian_killed": false,
+  "guardian_log_tail": [
+    "[guardian] -> allow",
+    "[guardian] steps/toolCallRequest session=c55ed95a req=7638aaa1",
+    "[guardian] -> allow",
+    "[guardian] steps/toolCallResult session=c55ed95a req=a8ffc830",
+    "[guardian] -> allow",
+    "[guardian] steps/toolCallRequest session=c55ed95a req=2972e5b6",
+    "[guardian] -> ask",
+    "[guardian] steps/toolCallResult session=c55ed95a req=22bb0745",
+    "[guardian] -> allow",
+    "[guardian] -> allow",
+    "[guardian] -> allow",
+    "[guardian] -> allow"
+  ],
+  "tools_offered": [
+    "Agent",
+    "AskUserQuestion",
+    "Bash",
+    "Edit",
+    "Glob",
+    "Grep",
+    "ListAgents",
+    "Read",
+    "ReportFindings",
+    "ScheduleWakeup",
+    "Skill",
+    "ToolSearch",
+    "Workflow",
+    "DeferredToolPlaceholder",
+    "Write"
+  ],
+  "hook_text_sent_with_result": [
+    "Tool loaded."
+  ],
+  "approver_prompts": [
+    {
+      "tool": "NotebookEdit",
+      "input": {
+        "notebook_path": "<REPORT>\\project\\work\\nb.ipynb",
+        "cell_id": "c1",
+        "new_source": "print('NB-MARKER')"
+      },
+      "answer": "allow"
+    }
+  ],
+  "claude_binary_version": null,
+  "model_got_tool_result": true,
+  "model_saw_real_output_marker": true,
+  "model_saw_replacement": false,
+  "model_tool_result_is_error": false,
+  "model_tool_result_text": "Updated cell c1 with print('NB-MARKER')",
+  "model_final_answer": "Done.",
+  "real_model_calls": null
+}

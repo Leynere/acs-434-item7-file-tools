@@ -1,0 +1,1 @@
+{"t": 1795952226.357, "prompt": {"tool_name": "Grep", "input": {"pattern": "AKIA", "path": "<REPORT>\\project\\work"}, "tool_use_id": "toolu_item7_0"}, "answer": {"behavior": "allow", "updatedInput": {"pattern": "AKIA", "path": "<REPORT>\\project\\work"}}}

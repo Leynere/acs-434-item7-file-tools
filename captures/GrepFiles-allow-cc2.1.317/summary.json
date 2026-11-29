@@ -1,0 +1,167 @@
+[
+  {
+    "case": "GrepFiles-allow-cc2.1.317",
+    "run": 1,
+    "claude_exit": 0,
+    "duration_s": 8.9,
+    "request_reached_guardian": 1,
+    "result_reached_guardian": 1,
+    "request_verdict": [
+      "allow"
+    ],
+    "result_verdict": [
+      "allow"
+    ],
+    "tool_effect_on_disk": null,
+    "audit_events": [],
+    "guardian_killed": false,
+    "guardian_log_tail": [
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallRequest session=f580a960 req=783210cd",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallResult session=f580a960 req=03161a11",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow"
+    ],
+    "tools_offered": [
+      "Agent",
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Read",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "Skill",
+      "ToolSearch",
+      "Workflow",
+      "DeferredToolPlaceholder",
+      "Write"
+    ],
+    "hook_text_sent_with_result": [],
+    "approver_prompts": [],
+    "claude_binary_version": "2.1.317",
+    "model_got_tool_result": true,
+    "model_saw_real_output_marker": true,
+    "model_saw_replacement": false,
+    "model_tool_result_is_error": false,
+    "model_tool_result_text": "Found 1 file\nwork\\seed.txt",
+    "model_final_answer": "Done.",
+    "real_model_calls": null
+  },
+  {
+    "case": "GrepFiles-allow-cc2.1.317",
+    "run": 2,
+    "claude_exit": 0,
+    "duration_s": 8.4,
+    "request_reached_guardian": 1,
+    "result_reached_guardian": 1,
+    "request_verdict": [
+      "allow"
+    ],
+    "result_verdict": [
+      "allow"
+    ],
+    "tool_effect_on_disk": null,
+    "audit_events": [],
+    "guardian_killed": false,
+    "guardian_log_tail": [
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallRequest session=39382f4b req=783210cd",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallResult session=39382f4b req=bd937ce9",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow"
+    ],
+    "tools_offered": [
+      "Agent",
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Read",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "Skill",
+      "ToolSearch",
+      "Workflow",
+      "DeferredToolPlaceholder",
+      "Write"
+    ],
+    "hook_text_sent_with_result": [],
+    "approver_prompts": [],
+    "claude_binary_version": "2.1.317",
+    "model_got_tool_result": true,
+    "model_saw_real_output_marker": true,
+    "model_saw_replacement": false,
+    "model_tool_result_is_error": false,
+    "model_tool_result_text": "Found 1 file\nwork\\seed.txt",
+    "model_final_answer": "Done.",
+    "real_model_calls": null
+  },
+  {
+    "case": "GrepFiles-allow-cc2.1.317",
+    "run": 3,
+    "claude_exit": 0,
+    "duration_s": 8.5,
+    "request_reached_guardian": 1,
+    "result_reached_guardian": 1,
+    "request_verdict": [
+      "allow"
+    ],
+    "result_verdict": [
+      "allow"
+    ],
+    "tool_effect_on_disk": null,
+    "audit_events": [],
+    "guardian_killed": false,
+    "guardian_log_tail": [
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallRequest session=9726db30 req=783210cd",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallResult session=9726db30 req=736fce0d",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow"
+    ],
+    "tools_offered": [
+      "Agent",
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Read",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "Skill",
+      "ToolSearch",
+      "Workflow",
+      "DeferredToolPlaceholder",
+      "Write"
+    ],
+    "hook_text_sent_with_result": [],
+    "approver_prompts": [],
+    "claude_binary_version": "2.1.317",
+    "model_got_tool_result": true,
+    "model_saw_real_output_marker": true,
+    "model_saw_replacement": false,
+    "model_tool_result_is_error": false,
+    "model_tool_result_text": "Found 1 file\nwork\\seed.txt",
+    "model_final_answer": "Done.",
+    "real_model_calls": null
+  }
+]

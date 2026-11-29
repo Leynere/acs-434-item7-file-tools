@@ -1,0 +1,4 @@
+ACS_AUDIT {"acs_audit_event": "modify_unsupported", "detail": "PostToolUseFailure takes no replacement output", "hook": "PostToolUseFailure", "reason_codes": ["modify_unsupported"], "timestamp": "2026-11-29T14:51:21.646Z", "tool": "Glob"}
+
+ACS_AUDIT {"acs_audit_event": "unenforceable_decision", "decision": "modify", "hook": "PostToolUseFailure", "reason": "Report 434 item 7: this tool result is replaced by test policy.", "timestamp": "2026-11-29T14:51:21.646Z", "tool": "Glob"}
+

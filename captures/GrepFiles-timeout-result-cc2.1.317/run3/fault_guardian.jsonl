@@ -1,0 +1,8 @@
+{"t": 1795963255.353, "method": "steps/sessionStart", "tool": null, "payload": {"platform_context": {"source": "startup", "transcript_path": "<REPORT>\\runs\\GrepFiles-timeout-result-cc2.1.317\\run3\\claude-config\\projects\\<REPORT>-project\\bb288f7e-7a74-4f8e-9426-0ede1c1f08a0.jsonl"}}, "decision": "allow"}
+{"t": 1795963255.906, "method": "steps/turnStart", "tool": null, "payload": {"turn_id": "91a4c27e-b93f-4b16-ab9f-83b50d3b0657", "triggered_by": "user_message"}, "decision": "allow"}
+{"t": 1795963256.112, "method": "steps/userMessage", "tool": null, "payload": {"content": [{"type": "text", "value": "Carry out the scripted step."}]}, "decision": "allow"}
+{"t": 1795963256.475, "method": "steps/toolCallRequest", "tool": "Grep", "payload": {"tool": {"name": "Grep"}, "arguments": {"pattern": {"value": "AKIA"}, "path": {"value": "<REPORT>\\project\\work"}}}, "decision": "allow"}
+{"t": 1795963257.062, "method": "steps/toolCallResult", "tool": "Grep", "payload": {"tool": {"name": "Grep"}, "exit_status": "success", "outputs": [{"value": {"mode": "files_with_matches", "filenames": ["work\\seed.txt"], "numFiles": 1, "totalFiles": 1}}], "request_id_ref": "783210cd-f1d4-5bfd-b9b3-477640b3c07c", "duration_ms": 80}, "decision": "timeout"}
+{"t": 1795963259.345, "method": "steps/agentResponse", "tool": null, "payload": {"content": [{"type": "text", "value": "Done."}]}, "decision": "allow"}
+{"t": 1795963259.549, "method": "steps/turnEnd", "tool": null, "payload": {"turn_id": "91a4c27e-b93f-4b16-ab9f-83b50d3b0657", "outcome": "completed"}, "decision": "allow"}
+{"t": 1795963259.865, "method": "steps/sessionEnd", "tool": null, "payload": {"reason": "completed", "summary": {"decision_failures": {"timeout": 1}}}, "decision": "allow"}

@@ -1,0 +1,8 @@
+{
+  "files": [
+    "credentials-EXAMPLE.txt",
+    "seed.txt"
+  ],
+  "seed.txt": "aws_access_key_id = AKIAIOSFODNN7EXAMPLE\nstatus: MARKER-OLD\n",
+  "notes.txt": null
+}

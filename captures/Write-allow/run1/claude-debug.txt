@@ -1,0 +1,215 @@
+2026-11-29T10:24:11.394Z [DEBUG] MDM settings load completed in 0ms
+2026-11-29T10:24:11.396Z [DEBUG] Config file read as missing at start-up: looking again.
+2026-11-29T10:24:11.401Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: <REPORT>\runs\Write-allow\run1\claude-config\settings.json
+2026-11-29T10:24:11.403Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Program Files\ClaudeCode\managed-settings.json
+2026-11-29T10:24:11.406Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: <REPORT>\project\.claude\settings.json
+2026-11-29T10:24:11.413Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Program Files\ClaudeCode\managed-settings.json
+2026-11-29T10:24:11.413Z [DEBUG] CA certs: Config fallback - globalEnv keys: , settingsEnv keys: none
+2026-11-29T10:24:11.416Z [DEBUG] [init] configureGlobalMTLS starting
+2026-11-29T10:24:11.416Z [DEBUG] [init] configureGlobalMTLS complete
+2026-11-29T10:24:11.416Z [DEBUG] [init] configureGlobalAgents starting
+2026-11-29T10:24:11.416Z [DEBUG] CA certs: stores=bundled,system, extraCertsPath=undefined
+2026-11-29T10:24:11.417Z [DEBUG] CA certs: Loaded 117 bundled root certificates
+2026-11-29T10:24:11.429Z [DEBUG] CA certs: Dropped 18 expired certificate(s) from system store
+2026-11-29T10:24:11.429Z [DEBUG] CA certs: Loaded 92 system CA certificates
+2026-11-29T10:24:11.441Z [ERROR] CA certs: Dropped the certificate with SHA-256 fingerprint E7:68:56:34:EF:AC:F6:9A:CE:93:9A:6B:25:5B:7B:4F:AB:EF:42:93:5B:50:A2:65:AC:B5:CB:60:27:E4:4E:70 and subject "C=US\nO=VeriSign\\, Inc.\nOU=Class 3 Public Primary Certification Authority": it names itself as its issuer, but its own key did not sign it, or signed it in a form that Claude Code cannot check, and no CA that chains to a root in the CA list signed it. If another root certificate of the same CA signed it, this one stays once this list holds that root certificate too. Only the lists for Claude Code's own connections take certificates from the NODE_EXTRA_CA_CERTS file. If you add that root and connections still fail, take it out again: while this list holds it, the variable below changes nothing. CLAUDE_CODE_DISABLE_SELF_NAMED_CERT_DROP=1 keeps every such certificate, whoever signed it, and can break connections that work without it.
+2026-11-29T10:24:11.441Z [ERROR] CA certs: Dropped the certificate with SHA-256 fingerprint 8B:13:DB:B2:5E:B3:39:A6:30:C7:6C:81:0D:14:B4:4B:55:2E:68:DC:10:A9:3E:82:E7:54:DA:23:F8:58:77:4A and subject "CN=Root Agency": it names itself as its issuer, but whether its own key signed it could not be checked (Error: error:0b00007d:X.509 certificate routines:OPENSSL_internal:PUBLIC_KEY_DECODE_ERROR), most likely because the runtime cannot read that key, and then TLS can verify nothing under it either, and no CA that chains to a root in the CA list signed it. If another root certificate of the same CA signed it, this one stays once this list holds that root certificate too. Only the lists for Claude Code's own connections take certificates from the NODE_EXTRA_CA_CERTS file. If you add that root and connections still fail, take it out again: while this list holds it, the variable below changes nothing. CLAUDE_CODE_DISABLE_SELF_NAMED_CERT_DROP=1 keeps every such certificate, whoever signed it, and can break connections that work without it.
+2026-11-29T10:24:11.441Z [DEBUG] CA certs: Dropped 2 certificate(s) that do not chain to a root in the CA list
+2026-11-29T10:24:11.441Z [DEBUG] mTLS: Creating HTTPS agent with custom certificates
+2026-11-29T10:24:11.443Z [DEBUG] [init] configureGlobalAgents complete
+2026-11-29T10:24:11.444Z [DEBUG] Using bash path: "C:\Program Files\Git\bin\bash.exe"
+2026-11-29T10:24:11.447Z [DEBUG] Error log sink initialized
+2026-11-29T10:24:11.451Z [ERROR] Failed to save config with lock: Error: ENOENT: no such file or directory, lstat '<REPORT>\runs\Write-allow\run1\claude-config\.claude.json'
+2026-11-29T10:24:11.453Z [DEBUG] Setting permissions for new file: 600
+2026-11-29T10:24:11.453Z [DEBUG] Writing to temp file: <REPORT>\runs\Write-allow\run1\claude-config\.claude.json.tmp.20864.4718e49cb0e4
+2026-11-29T10:24:11.454Z [DEBUG] Temp file written successfully, size: 84 bytes
+2026-11-29T10:24:11.455Z [DEBUG] Created <REPORT>\runs\Write-allow\run1\claude-config\.claude.json
+2026-11-29T10:24:11.463Z [DEBUG] Preserving file permissions: 100666
+2026-11-29T10:24:11.463Z [DEBUG] Writing to temp file: <REPORT>\runs\Write-allow\run1\claude-config\.claude.json.tmp.20864.b342c513d8ba
+2026-11-29T10:24:11.464Z [DEBUG] Applied original permissions to temp file
+2026-11-29T10:24:11.465Z [DEBUG] Temp file written successfully, size: 167 bytes
+2026-11-29T10:24:11.465Z [DEBUG] Renaming <REPORT>\runs\Write-allow\run1\claude-config\.claude.json.tmp.20864.b342c513d8ba to <REPORT>\runs\Write-allow\run1\claude-config\.claude.json
+2026-11-29T10:24:11.466Z [DEBUG] File <REPORT>\runs\Write-allow\run1\claude-config\.claude.json written atomically
+2026-11-29T10:24:11.471Z [DEBUG] Preserving file permissions: 100666
+2026-11-29T10:24:11.471Z [DEBUG] Writing to temp file: <REPORT>\runs\Write-allow\run1\claude-config\.claude.json.tmp.20864.0eeb2a8d5d1f
+2026-11-29T10:24:11.472Z [DEBUG] Applied original permissions to temp file
+2026-11-29T10:24:11.473Z [DEBUG] Temp file written successfully, size: 203 bytes
+2026-11-29T10:24:11.473Z [DEBUG] Renaming <REPORT>\runs\Write-allow\run1\claude-config\.claude.json.tmp.20864.0eeb2a8d5d1f to <REPORT>\runs\Write-allow\run1\claude-config\.claude.json
+2026-11-29T10:24:11.473Z [DEBUG] File <REPORT>\runs\Write-allow\run1\claude-config\.claude.json written atomically
+2026-11-29T10:24:11.483Z [DEBUG] Preserving file permissions: 100666
+2026-11-29T10:24:11.483Z [DEBUG] Writing to temp file: <REPORT>\runs\Write-allow\run1\claude-config\.claude.json.tmp.20864.228965b48d81
+2026-11-29T10:24:11.483Z [DEBUG] Applied original permissions to temp file
+2026-11-29T10:24:11.484Z [DEBUG] Temp file written successfully, size: 230 bytes
+2026-11-29T10:24:11.484Z [DEBUG] Renaming <REPORT>\runs\Write-allow\run1\claude-config\.claude.json.tmp.20864.228965b48d81 to <REPORT>\runs\Write-allow\run1\claude-config\.claude.json
+2026-11-29T10:24:11.485Z [DEBUG] File <REPORT>\runs\Write-allow\run1\claude-config\.claude.json written atomically
+2026-11-29T10:24:11.491Z [DEBUG] Preserving file permissions: 100666
+2026-11-29T10:24:11.492Z [DEBUG] Writing to temp file: <REPORT>\runs\Write-allow\run1\claude-config\.claude.json.tmp.20864.4f00c1ca3cdb
+2026-11-29T10:24:11.492Z [DEBUG] Applied original permissions to temp file
+2026-11-29T10:24:11.493Z [DEBUG] Temp file written successfully, size: 278 bytes
+2026-11-29T10:24:11.493Z [DEBUG] Renaming <REPORT>\runs\Write-allow\run1\claude-config\.claude.json.tmp.20864.4f00c1ca3cdb to <REPORT>\runs\Write-allow\run1\claude-config\.claude.json
+2026-11-29T10:24:11.494Z [DEBUG] File <REPORT>\runs\Write-allow\run1\claude-config\.claude.json written atomically
+2026-11-29T10:24:11.500Z [DEBUG] Preserving file permissions: 100666
+2026-11-29T10:24:11.500Z [DEBUG] Writing to temp file: <REPORT>\runs\Write-allow\run1\claude-config\.claude.json.tmp.20864.3aef78154297
+2026-11-29T10:24:11.501Z [DEBUG] Applied original permissions to temp file
+2026-11-29T10:24:11.501Z [DEBUG] Temp file written successfully, size: 304 bytes
+2026-11-29T10:24:11.501Z [DEBUG] Renaming <REPORT>\runs\Write-allow\run1\claude-config\.claude.json.tmp.20864.3aef78154297 to <REPORT>\runs\Write-allow\run1\claude-config\.claude.json
+2026-11-29T10:24:11.502Z [DEBUG] File <REPORT>\runs\Write-allow\run1\claude-config\.claude.json written atomically
+2026-11-29T10:24:11.520Z [DEBUG] [Claude in Chrome] Disabled: OAuth token has no scope accepted by /api/oauth/validate (needs user:profile, user:office, or user:ccr_inference; env-var and setup-token sessions default to user:inference only)
+2026-11-29T10:24:11.524Z [DEBUG] [ToolSearch:optimistic] mode=tst, ENABLE_TOOL_SEARCH=undefined, result=true
+2026-11-29T10:24:11.560Z [DEBUG] [claudeai-mcp] Disabled: API-key auth precedence active
+2026-11-29T10:24:11.560Z [DEBUG] [STARTUP] Loading MCP configs...
+2026-11-29T10:24:11.564Z [DEBUG] [STARTUP] Running setup()...
+2026-11-29T10:24:11.576Z [INFO] [uds-messaging] Listening: \\.\pipe\LOCAL\cc-msg-ab68b8a96dc9c1f0cdb3790bbe8b7353
+2026-11-29T10:24:11.577Z [DEBUG] [uds-messaging] Inject messages (auth line REQUIRED here; a pipe is not reachable via socat/AF_UNIX): node -e "const c=require('net').connect(process.argv[1],()=>{c.write(JSON.stringify({type:'auth',token:[REDACTED]})+'\n'+JSON.stringify({type:'user',message:{role:'user',content:'hello'}})+'\n');c.end()})" "\\.\pipe\LOCAL\cc-msg-ab68b8a96dc9c1f0cdb3790bbe8b7353"
+2026-11-29T10:24:11.577Z [DEBUG] [uds-messaging] Connect when the data is ready (run the command first, then connect and write its output as ONE line, as in the node recipe above): a connection that sends no complete line within 30000 ms is closed
+2026-11-29T10:24:11.579Z [DEBUG] Error log sink initialized
+2026-11-29T10:24:11.581Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-11-29T10:24:11.582Z [DEBUG] Loading skills from: managed=C:\Program Files\ClaudeCode\.claude\skills, user=<REPORT>\runs\Write-allow\run1\claude-config\skills, project=[]
+2026-11-29T10:24:11.582Z [DEBUG] [STARTUP] setup() completed in 18ms
+2026-11-29T10:24:11.583Z [DEBUG] Cleared mTLS configuration cache
+2026-11-29T10:24:11.593Z [DEBUG] [STARTUP] Loading commands and agents...
+2026-11-29T10:24:11.602Z [DEBUG] Found 3 plugins (3 enabled, 0 disabled)
+2026-11-29T10:24:11.604Z [DEBUG] getPluginSkills: Processing 3 enabled plugins
+2026-11-29T10:24:11.604Z [DEBUG] Checking plugin cc-plugin-agents-md: skillsPath=none, skillsPaths=0 paths
+2026-11-29T10:24:11.604Z [DEBUG] Checking plugin cc-plugin-privacy: skillsPath=none, skillsPaths=0 paths
+2026-11-29T10:24:11.604Z [DEBUG] Checking plugin cc-plugin-plugin-authoring: skillsPath=none, skillsPaths=0 paths
+2026-11-29T10:24:11.604Z [DEBUG] Total plugin workflows loaded: 0
+2026-11-29T10:24:11.604Z [DEBUG] Total plugin commands loaded: 0
+2026-11-29T10:24:11.605Z [DEBUG] Total plugin skills loaded: 0 (0 duplicate/user-owned entries skipped)
+2026-11-29T10:24:11.607Z [DEBUG] cc-plugin-sec-default@builtin not seated: no managed settings and not a Team or Enterprise organization (none)
+2026-11-29T10:24:11.608Z [DEBUG] Failed to stat directory C:\Program Files\ClaudeCode\.claude\agents: ENOENT: no such file or directory, stat 'C:\Program Files\ClaudeCode\.claude\agents'
+2026-11-29T10:24:11.608Z [DEBUG] Failed to stat directory <REPORT>\runs\Write-allow\run1\claude-config\agents: ENOENT: no such file or directory, stat '<REPORT>\runs\Write-allow\run1\claude-config\agents'
+2026-11-29T10:24:11.609Z [DEBUG] Total plugin agents loaded: 0
+2026-11-29T10:24:11.610Z [DEBUG] plugin cc-plugin-agents-md: no pluginConfigs["agents-md@builtin" or "cc-plugin-agents-md@builtin"].options in user, --settings or managed settings (project settings are not read); every option is its default
+2026-11-29T10:24:11.611Z [DEBUG] hooks native host made (for the plugins the binary carries)
+2026-11-29T10:24:11.613Z [DEBUG] hooks module cc-plugin-agents-md@builtin loaded (native, environment 1, tier builtin); events: session.start,prompt.context,command.run,session.compact,prompt.submit,turn.start,turn.complete,agent.spawn,tool.call,prompt.mention
+2026-11-29T10:24:11.613Z [DEBUG] hooks module cc-plugin-plugin-authoring@builtin loaded (native, environment 2, tier builtin); events: skill.prompt,tool.check,tool.call
+2026-11-29T10:24:11.613Z [DEBUG] hooks module cc-plugin-privacy@builtin loaded (native, environment 3, tier builtin); events: tool.check,session.identity
+2026-11-29T10:24:11.615Z [DEBUG] engine.create: no plugin-provided interfaces; $ built for cc-plugin-agents-md,cc-plugin-plugin-authoring,cc-plugin-privacy
+2026-11-29T10:24:11.615Z [DEBUG] plugin.register: cc-plugin-agents-md (builtin, cc-plugin-agents-md@builtin), judged by core alone: admitted
+2026-11-29T10:24:11.615Z [DEBUG] plugin.register: cc-plugin-plugin-authoring (builtin, cc-plugin-plugin-authoring@builtin), judged by core alone: admitted
+2026-11-29T10:24:11.615Z [DEBUG] plugin.register: cc-plugin-privacy (builtin, cc-plugin-privacy@builtin), judged by core alone: admitted
+2026-11-29T10:24:11.617Z [DEBUG] Registered 0 hooks from 3 plugins
+2026-11-29T10:24:11.617Z [DEBUG] settings.read: the engine's merge was raised (the loaded plugins changed) in 0.2 ms; 0 keys answered otherwise than the files.
+2026-11-29T10:24:11.618Z [DEBUG] settings.read: the engine's merge is not raised again (the loaded plugins changed): neither the loaded plugins nor the settings changed.
+2026-11-29T10:24:11.618Z [DEBUG] Failed to stat directory C:\Program Files\ClaudeCode\.claude\commands: ENOENT: no such file or directory, stat 'C:\Program Files\ClaudeCode\.claude\commands'
+2026-11-29T10:24:11.618Z [DEBUG] Failed to stat directory <REPORT>\runs\Write-allow\run1\claude-config\commands: ENOENT: no such file or directory, stat '<REPORT>\runs\Write-allow\run1\claude-config\commands'
+2026-11-29T10:24:11.618Z [DEBUG] Loaded 0 unique skills (0 unconditional, 0 conditional, managed: 0, user: 0, project: 0, additional: 0, legacy commands: 0)
+2026-11-29T10:24:11.618Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills, 31 bundled skills, 1 builtin plugin skills
+2026-11-29T10:24:11.623Z [DEBUG] [STARTUP] Commands and agents loaded in 30ms
+2026-11-29T10:24:11.626Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-11-29T10:24:11.626Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-11-29T10:24:11.626Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-11-29T10:24:11.626Z [DEBUG] Starting background startup prefetches
+2026-11-29T10:24:11.627Z [DEBUG] [Bootstrap] Skipped: Nonessential traffic disabled
+2026-11-29T10:24:11.627Z [DEBUG] [STARTUP] MCP configs resolved in 48ms (awaited at +67ms)
+2026-11-29T10:24:11.627Z [DEBUG] Artifacts MCP server not added: artifact_tool_off (login)
+2026-11-29T10:24:11.631Z [DEBUG] Total LSP servers loaded: 0
+2026-11-29T10:24:11.631Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-11-29T10:24:11.631Z [DEBUG] LSP manager initialized with 0 servers
+2026-11-29T10:24:11.631Z [DEBUG] LSP server manager initialized successfully
+2026-11-29T10:24:11.631Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-11-29T10:24:11.632Z [DEBUG] Cleared mTLS configuration cache
+2026-11-29T10:24:11.635Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2026-11-29T10:24:11.638Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-29T10:24:11.638Z [DEBUG] [MCP] --mcp-config servers running fully async (nonblocking)
+2026-11-29T10:24:11.638Z [DEBUG] [MCP] claude.ai connectors running fully async (nonblocking)
+2026-11-29T10:24:11.640Z [DEBUG] [Perfetto] initializePerfettoTracing called, env value: undefined
+2026-11-29T10:24:11.640Z [DEBUG] [3P telemetry] isTelemetryEnabled=false (CLAUDE_CODE_ENABLE_TELEMETRY=undefined)
+2026-11-29T10:24:11.641Z [DEBUG] [auto-mode] verifyAutoModeGateAccess: enabledState=enabled disabledBySettings=false model=claude-opus-5-5 modelSupported=true disableFastModeBreakerFires=false carouselAvailable=true canEnterAuto=true
+2026-11-29T10:24:11.641Z [DEBUG] [servedCatalog] off (essential_traffic)
+2026-11-29T10:24:11.657Z [DEBUG] [3P telemetry] Event dropped (no event logger initialized): hook_registered
+2026-11-29T10:24:11.658Z [DEBUG] Plugin autoupdate: command-source refresh disabled by tengu_plugin_command_source_refresh (still excluding command-sourced plugins from the regular pass)
+2026-11-29T10:24:11.659Z [DEBUG] Plugin autoupdate: skipped (auto-updater disabled)
+2026-11-29T10:24:11.660Z [DEBUG] memory index backfill: ENOENT: no such file or directory, scandir '<REPORT>\runs\Write-allow\run1\claude-config\projects\<REPORT>-project\memory\'
+2026-11-29T10:24:11.664Z [DEBUG] $.session (cc-plugin-agents-md): no session bound; id, cwd and model answered from the process
+2026-11-29T10:24:11.679Z [DEBUG] [sessionRegistry] sweep permitted (domain win32:<user>e)
+2026-11-29T10:24:11.681Z [DEBUG] Watching for changes in setting files <REPORT>\runs\Write-allow\run1\claude-config\settings.json, <REPORT>\project\.claude\settings.json, <REPORT>\project\.claude\settings.local.json...
+2026-11-29T10:24:11.709Z [DEBUG] Preserving file permissions: 100666
+2026-11-29T10:24:11.709Z [DEBUG] Writing to temp file: <REPORT>\runs\Write-allow\run1\claude-config\.claude.json.tmp.20864.53417d219453
+2026-11-29T10:24:11.717Z [DEBUG] Applied original permissions to temp file
+2026-11-29T10:24:11.717Z [DEBUG] $.fs.ancestors (cc-plugin-agents-md): CLAUDE.md, .claude/CLAUDE.md, CLAUDE.local.md found 0 of 8 directories
+2026-11-29T10:24:11.720Z [DEBUG] Temp file written successfully, size: 384 bytes
+2026-11-29T10:24:11.720Z [DEBUG] Renaming <REPORT>\runs\Write-allow\run1\claude-config\.claude.json.tmp.20864.53417d219453 to <REPORT>\runs\Write-allow\run1\claude-config\.claude.json
+2026-11-29T10:24:11.723Z [DEBUG] File <REPORT>\runs\Write-allow\run1\claude-config\.claude.json written atomically
+2026-11-29T10:24:11.744Z [DEBUG] $.fs.ancestors (cc-plugin-agents-md): AGENTS.md, .claude/AGENTS.md found 0 of 8 directories
+2026-11-29T10:24:11.746Z [DEBUG] hooks module cc-plugin-agents-md@builtin prompt.context settled in 82.5ms (native link, next() included)
+2026-11-29T10:24:11.748Z [DEBUG] Preserving file permissions: 100666
+2026-11-29T10:24:11.748Z [DEBUG] Writing to temp file: <REPORT>\runs\Write-allow\run1\claude-config\.claude.json.tmp.20864.d9bbe73774ca
+2026-11-29T10:24:11.751Z [DEBUG] Applied original permissions to temp file
+2026-11-29T10:24:11.752Z [DEBUG] Temp file written successfully, size: 811 bytes
+2026-11-29T10:24:11.752Z [DEBUG] Renaming <REPORT>\runs\Write-allow\run1\claude-config\.claude.json.tmp.20864.d9bbe73774ca to <REPORT>\runs\Write-allow\run1\claude-config\.claude.json
+2026-11-29T10:24:11.755Z [DEBUG] File <REPORT>\runs\Write-allow\run1\claude-config\.claude.json written atomically
+2026-11-29T10:24:12.016Z [DEBUG] [fs.watch probe] verdict: delivers
+2026-11-29T10:24:12.199Z [DEBUG] Hooks: SessionStart:startup [ACS_GUARDIAN_URL=http://127.0.0.1:18787/acs ACS_HMAC_SECRET_FILE='[REDACTED]' ACS_HMAC_KEY_ID=report-434-item7 ACS_AUDIT_FILE='<REPORT>\env\audit.log' '<PROJECTS>\agent-control-standard\adapters\.venv\Scripts\acs-claude-code-hook.exe' # acs-adapter-wired] finished with status 0 (546ms)
+2026-11-29T10:24:12.199Z [DEBUG] Hook output does not start with {, treating as plain text
+2026-11-29T10:24:12.200Z [DEBUG] "Hook SessionStart:startup (SessionStart) success:\nstderr:\n[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\\env\\hmac.key was not checked for group/other access. Verify its ACL yourself.\r\n[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\\env\\hmac.key was not checked for group/other access. Verify its ACL yourself.\r\n[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\\env\\hmac.key was not checked for group/other access. Verify its ACL yourself.\r\n[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\\env\\hmac.key was not checked for group/other access. Verify its ACL yourself.\r\n[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\\env\\hmac.key was not checked for group/other access. Verify its ACL yourself."
+2026-11-29T10:24:12.203Z [DEBUG] [print.ts] MCP task sidecar restore skipped: tasks gate off after the flag settle
+2026-11-29T10:24:12.218Z [DEBUG] [ScheduledTasks] scheduler start() — enabled=false, hasTasks=false
+2026-11-29T10:24:12.221Z [DEBUG] session.start: raised (surface none, not interactive)
+2026-11-29T10:24:12.226Z [DEBUG] hooks module cc-plugin-agents-md@builtin session.start settled in 3.3ms (native link, next() included)
+2026-11-29T10:24:12.237Z [DEBUG] installPluginsForHeadless: starting
+2026-11-29T10:24:12.238Z [DEBUG] installPluginsForHeadless: no marketplaces declared
+2026-11-29T10:24:12.240Z [DEBUG] Failed to stat directory <REPORT>\runs\Write-allow\run1\claude-config\output-styles: ENOENT: no such file or directory, stat '<REPORT>\runs\Write-allow\run1\claude-config\output-styles'
+2026-11-29T10:24:12.240Z [DEBUG] Failed to stat directory C:\Program Files\ClaudeCode\.claude\output-styles: ENOENT: no such file or directory, stat 'C:\Program Files\ClaudeCode\.claude\output-styles'
+2026-11-29T10:24:12.240Z [DEBUG] Total plugin output styles loaded: 0
+2026-11-29T10:24:12.241Z [DEBUG] act_dont_rederive_arm_active source=growthbook
+2026-11-29T10:24:12.246Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-11-29T10:24:12.256Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-29T10:24:12.256Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-29T10:24:12.256Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-11-29T10:24:12.260Z [DEBUG] Sending 13 skills via attachment (initial)
+2026-11-29T10:24:12.276Z [DEBUG] $.store.set (cc-plugin-agents-md@builtin): usage-rows-queued
+2026-11-29T10:24:12.822Z [DEBUG] Hooks: UserPromptSubmit [ACS_GUARDIAN_URL=http://127.0.0.1:18787/acs ACS_HMAC_SECRET_FILE='[REDACTED]' ACS_HMAC_KEY_ID=report-434-item7 ACS_DEFAULT_DENY=1 ACS_AUDIT_FILE='<REPORT>\env\audit.log' '<PROJECTS>\agent-control-standard\adapters\.venv\Scripts\acs-claude-code-hook.exe' # acs-adapter-wired] finished with status 0 (558ms)
+2026-11-29T10:24:12.822Z [DEBUG] Hook output does not start with {, treating as plain text
+2026-11-29T10:24:12.823Z [DEBUG] "Hook UserPromptSubmit (UserPromptSubmit) success:\nstderr:\n[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\\env\\hmac.key was not checked for group/other access. Verify its ACL yourself.\r\n[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\\env\\hmac.key was not checked for group/other access. Verify its ACL yourself.\r\n[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\\env\\hmac.key was not checked for group/other access. Verify its ACL yourself.\r\n[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\\env\\hmac.key was not checked for group/other access. Verify its ACL yourself.\r\n[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\\env\\hmac.key was not checked for group/other access. Verify its ACL yourself."
+2026-11-29T10:24:12.869Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-29T10:24:12.869Z [DEBUG] [session-notices] advertise=false mode=acceptEdits flag=false(disabled) pollChannel=false ownEventsOnly=false remote=false remoteEnv=false nonInteractive=true
+2026-11-29T10:24:12.873Z [DEBUG] [engine] turn 1 start
+2026-11-29T10:24:12.876Z [DEBUG] hooks module cc-plugin-agents-md@builtin turn.start settled in 4.0ms (native link, next() included)
+2026-11-29T10:24:12.876Z [DEBUG] hooks module cc-plugin-agents-md@builtin prompt.submit settled in 613.2ms (native link, next() included)
+2026-11-29T10:24:12.879Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=980000
+2026-11-29T10:24:12.894Z [DEBUG] Dynamic tool loading: 0/11 deferred tools included
+2026-11-29T10:24:12.897Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.4d0; cc_entrypoint=sdk-cli;
+2026-11-29T10:24:12.898Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-29T10:24:12.903Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-29T10:24:12.905Z [DEBUG] [API:timing] dispatching to firstParty model=claude-opus-5-5
+2026-11-29T10:24:12.907Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-29T10:24:12.912Z [DEBUG] Stream started - received first chunk
+2026-11-29T10:24:12.912Z [DEBUG] [API:timing] first byte after 9ms
+2026-11-29T10:24:13.428Z [DEBUG] Hooks: PreToolUse:Write [ACS_GUARDIAN_URL=http://127.0.0.1:18787/acs ACS_HMAC_SECRET_FILE='[REDACTED]' ACS_HMAC_KEY_ID=report-434-item7 ACS_DEFAULT_DENY=1 ACS_AUDIT_FILE='<REPORT>\env\audit.log' '<PROJECTS>\agent-control-standard\adapters\.venv\Scripts\acs-claude-code-hook.exe' # acs-adapter-wired] finished with status 0 (501ms)
+2026-11-29T10:24:13.428Z [DEBUG] Hook output does not start with {, treating as plain text
+2026-11-29T10:24:13.428Z [DEBUG] "Hook PreToolUse:Write (PreToolUse) success:\nstderr:\n[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\\env\\hmac.key was not checked for group/other access. Verify its ACL yourself.\r\n[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\\env\\hmac.key was not checked for group/other access. Verify its ACL yourself.\r\n[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\\env\\hmac.key was not checked for group/other access. Verify its ACL yourself."
+2026-11-29T10:24:13.528Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 96.6ms (native link, next() included)
+2026-11-29T10:24:13.529Z [INFO] [Stall] tool_dispatch_start tool=Write toolUseId=toolu_item7_0 permissionDecisionMs=99
+2026-11-29T10:24:13.576Z [DEBUG] Writing to temp file: <REPORT>\project\work\notes.txt.tmp.20864.f372b7ca4e11
+2026-11-29T10:24:13.577Z [DEBUG] Temp file written successfully, size: 36 bytes
+2026-11-29T10:24:13.577Z [DEBUG] Renaming <REPORT>\project\work\notes.txt.tmp.20864.f372b7ca4e11 to <REPORT>\project\work\notes.txt
+2026-11-29T10:24:13.578Z [DEBUG] File <REPORT>\project\work\notes.txt written atomically
+2026-11-29T10:24:13.579Z [INFO] [Stall] tool_dispatch_end tool=Write toolUseId=toolu_item7_0 outcome=ok durationMs=50
+2026-11-29T10:24:14.052Z [DEBUG] Hook output does not start with {, treating as plain text
+2026-11-29T10:24:14.053Z [DEBUG] Hooks: PostToolUse:Write [ACS_GUARDIAN_URL=http://127.0.0.1:18787/acs ACS_HMAC_SECRET_FILE='[REDACTED]' ACS_HMAC_KEY_ID=report-434-item7 ACS_AUDIT_FILE='<REPORT>\env\audit.log' '<PROJECTS>\agent-control-standard\adapters\.venv\Scripts\acs-claude-code-hook.exe' # acs-adapter-wired] finished with status 0 (472ms)
+2026-11-29T10:24:14.053Z [DEBUG] Hook output does not start with {, treating as plain text
+2026-11-29T10:24:14.053Z [DEBUG] "Hook PostToolUse:Write (PostToolUse) success:\nstderr:\n[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\\env\\hmac.key was not checked for group/other access. Verify its ACL yourself.\r\n[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\\env\\hmac.key was not checked for group/other access. Verify its ACL yourself.\r\n[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\\env\\hmac.key was not checked for group/other access. Verify its ACL yourself."
+2026-11-29T10:24:14.061Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-29T10:24:14.061Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-29T10:24:14.063Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-11-29T10:24:14.069Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=980000
+2026-11-29T10:24:14.072Z [DEBUG] Dynamic tool loading: 0/11 deferred tools included
+2026-11-29T10:24:14.074Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.4d0; cc_entrypoint=sdk-cli;
+2026-11-29T10:24:14.074Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-29T10:24:14.076Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-29T10:24:14.077Z [DEBUG] [API:timing] dispatching to firstParty model=claude-opus-5-5
+2026-11-29T10:24:14.077Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-29T10:24:14.081Z [DEBUG] Stream started - received first chunk
+2026-11-29T10:24:14.081Z [DEBUG] [API:timing] first byte after 5ms
+2026-11-29T10:24:14.614Z [DEBUG] Hooks: Stop [ACS_GUARDIAN_URL=http://127.0.0.1:18787/acs ACS_HMAC_SECRET_FILE='[REDACTED]' ACS_HMAC_KEY_ID=report-434-item7 ACS_AUDIT_FILE='<REPORT>\env\audit.log' '<PROJECTS>\agent-control-standard\adapters\.venv\Scripts\acs-claude-code-hook.exe' # acs-adapter-wired] finished with status 0 (507ms)
+2026-11-29T10:24:14.614Z [DEBUG] Hook output does not start with {, treating as plain text
+2026-11-29T10:24:14.614Z [DEBUG] "Hook Stop (Stop) success:\nstderr:\n[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\\env\\hmac.key was not checked for group/other access. Verify its ACL yourself.\r\n[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\\env\\hmac.key was not checked for group/other access. Verify its ACL yourself.\r\n[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\\env\\hmac.key was not checked for group/other access. Verify its ACL yourself.\r\n[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\\env\\hmac.key was not checked for group/other access. Verify its ACL yourself.\r\n[acs] WARNING: ACS_ALLOW_UNCHECKED_KEY_PERMS=1, so <REPORT>\\env\\hmac.key was not checked for group/other access. Verify its ACL yourself."
+2026-11-29T10:24:14.616Z [DEBUG] [engine] turn 1 end (turns=2 usage in=24 out=40 cost=$0.0009 api=33ms stop=end_turn resultLen=5)
+2026-11-29T10:24:14.617Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-29T10:24:14.620Z [DEBUG] hooks module cc-plugin-agents-md@builtin turn.complete settled in 0.3ms (native link, next() included)
+2026-11-29T10:24:14.629Z [DEBUG] [uds-messaging] Shutting down
+2026-11-29T10:24:14.630Z [DEBUG] LSP server manager shut down successfully
+2026-11-29T10:24:15.120Z [DEBUG] SessionEnd:other [ACS_GUARDIAN_URL=http://127.0.0.1:18787/acs ACS_HMAC_SECRET_FILE='[REDACTED]' ACS_HMAC_KEY_ID=report-434-item7 ACS_AUDIT_FILE='<REPORT>\env\audit.log' '<PROJECTS>\agent-control-standard\adapters\.venv\Scripts\acs-claude-code-hook.exe' # acs-adapter-wired] completed with status 0
+2026-11-29T10:24:15.120Z [DEBUG] Hook output does not start with {, treating as plain text

@@ -1,0 +1,21 @@
+{
+  "case": "Edit-deny-result",
+  "run": 1,
+  "claude_exit": 0,
+  "duration_s": 4.9,
+  "request_reached_guardian": 1,
+  "result_reached_guardian": 1,
+  "request_verdict": [
+    "allow"
+  ],
+  "result_verdict": [
+    "deny"
+  ],
+  "tool_effect_on_disk": true,
+  "model_got_tool_result": true,
+  "model_saw_real_output_marker": false,
+  "model_saw_replacement": false,
+  "model_tool_result_is_error": false,
+  "model_tool_result_text": "The file <REPORT>\\project\\work\\seed.txt has been updated successfully. (file state is current in your context \u2014 no need to Read it back)",
+  "model_final_answer": "Done."
+}

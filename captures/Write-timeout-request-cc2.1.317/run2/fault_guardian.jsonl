@@ -1,0 +1,7 @@
+{"t": 1795962423.94, "method": "steps/sessionStart", "tool": null, "payload": {"platform_context": {"source": "startup", "transcript_path": "<REPORT>\\runs\\Write-timeout-request-cc2.1.317\\run2\\claude-config\\projects\\<REPORT>-project\\8e8e48e4-fcbc-40c9-9b2b-dc28ef7fcaf4.jsonl"}}, "decision": "allow"}
+{"t": 1795962424.494, "method": "steps/turnStart", "tool": null, "payload": {"turn_id": "f41fd21f-512c-48ba-9837-1767a529bd5d", "triggered_by": "user_message"}, "decision": "allow"}
+{"t": 1795962424.73, "method": "steps/userMessage", "tool": null, "payload": {"content": [{"type": "text", "value": "Carry out the scripted step."}]}, "decision": "allow"}
+{"t": 1795962425.101, "method": "steps/toolCallRequest", "tool": "Write", "payload": {"tool": {"name": "Write"}, "arguments": {"file_path": {"value": "<REPORT>\\project\\work\\notes.txt"}, "content": {"value": "ACS-434 item 7 marker: WRITE-MARKER\n"}}}, "decision": "timeout"}
+{"t": 1795962427.421, "method": "steps/agentResponse", "tool": null, "payload": {"content": [{"type": "text", "value": "Done."}]}, "decision": "allow"}
+{"t": 1795962427.643, "method": "steps/turnEnd", "tool": null, "payload": {"turn_id": "f41fd21f-512c-48ba-9837-1767a529bd5d", "outcome": "completed"}, "decision": "allow"}
+{"t": 1795962427.973, "method": "steps/sessionEnd", "tool": null, "payload": {"reason": "completed", "summary": {"decision_failures": {"timeout": 1}}}, "decision": "allow"}

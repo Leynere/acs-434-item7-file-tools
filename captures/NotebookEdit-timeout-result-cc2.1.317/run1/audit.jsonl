@@ -1,0 +1,4 @@
+ACS_AUDIT {"acs_audit_event": "unenforceable_decision", "hook": "PostToolUse", "reason": "ACS adapter: decision-failure (decision_timeout)", "timestamp": "2026-11-29T14:36:19.108Z", "tool": "NotebookEdit"}
+
+ACS_AUDIT {"acs_audit_event": "decision_failure_fail_closed", "cause": "decision_timeout", "error": "no complete response within 2s", "failure_class": "timeout", "hook": "PostToolUse", "method": "steps/toolCallResult", "posture": "fail_closed", "request_id": "e3d8fba8-e673-45de-bc99-5ee064608300", "session_id": "76068b63-5ab3-4b12-bd07-7edfaf81b493", "timestamp": "2026-11-29T14:36:19.108Z"}
+

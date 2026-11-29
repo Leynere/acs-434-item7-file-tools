@@ -1,0 +1,173 @@
+[
+  {
+    "case": "WriteUpdate-allow-cc2.1.317",
+    "run": 1,
+    "claude_exit": 0,
+    "duration_s": 4.8,
+    "request_reached_guardian": 1,
+    "result_reached_guardian": 1,
+    "request_verdict": [
+      "allow"
+    ],
+    "result_verdict": [
+      "allow"
+    ],
+    "tool_effect_on_disk": "WRITE-UPDATE-MARKER\n",
+    "audit_events": [],
+    "guardian_killed": false,
+    "guardian_log_tail": [
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallRequest session=bf3ced4b req=783210cd",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallResult session=bf3ced4b req=efec3520",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallRequest session=bf3ced4b req=7638aaa1",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallResult session=bf3ced4b req=fbce8e2b",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow"
+    ],
+    "tools_offered": [
+      "Agent",
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Read",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "Skill",
+      "ToolSearch",
+      "Workflow",
+      "DeferredToolPlaceholder",
+      "Write"
+    ],
+    "hook_text_sent_with_result": [],
+    "approver_prompts": [],
+    "claude_binary_version": "2.1.317",
+    "model_got_tool_result": true,
+    "model_saw_real_output_marker": true,
+    "model_saw_replacement": false,
+    "model_tool_result_is_error": false,
+    "model_tool_result_text": "The file <REPORT>\\project\\work\\seed.txt has been updated successfully. (file state is current in your context \u2014 no need to Read it back)",
+    "model_final_answer": "Done.",
+    "real_model_calls": null
+  },
+  {
+    "case": "WriteUpdate-allow-cc2.1.317",
+    "run": 2,
+    "claude_exit": 0,
+    "duration_s": 4.8,
+    "request_reached_guardian": 1,
+    "result_reached_guardian": 1,
+    "request_verdict": [
+      "allow"
+    ],
+    "result_verdict": [
+      "allow"
+    ],
+    "tool_effect_on_disk": "WRITE-UPDATE-MARKER\n",
+    "audit_events": [],
+    "guardian_killed": false,
+    "guardian_log_tail": [
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallRequest session=ccfda249 req=783210cd",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallResult session=ccfda249 req=00f4c452",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallRequest session=ccfda249 req=7638aaa1",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallResult session=ccfda249 req=4da5e3d5",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow"
+    ],
+    "tools_offered": [
+      "Agent",
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Read",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "Skill",
+      "ToolSearch",
+      "Workflow",
+      "DeferredToolPlaceholder",
+      "Write"
+    ],
+    "hook_text_sent_with_result": [],
+    "approver_prompts": [],
+    "claude_binary_version": "2.1.317",
+    "model_got_tool_result": true,
+    "model_saw_real_output_marker": true,
+    "model_saw_replacement": false,
+    "model_tool_result_is_error": false,
+    "model_tool_result_text": "The file <REPORT>\\project\\work\\seed.txt has been updated successfully. (file state is current in your context \u2014 no need to Read it back)",
+    "model_final_answer": "Done.",
+    "real_model_calls": null
+  },
+  {
+    "case": "WriteUpdate-allow-cc2.1.317",
+    "run": 3,
+    "claude_exit": 0,
+    "duration_s": 4.8,
+    "request_reached_guardian": 1,
+    "result_reached_guardian": 1,
+    "request_verdict": [
+      "allow"
+    ],
+    "result_verdict": [
+      "allow"
+    ],
+    "tool_effect_on_disk": "WRITE-UPDATE-MARKER\n",
+    "audit_events": [],
+    "guardian_killed": false,
+    "guardian_log_tail": [
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallRequest session=ca5c6e35 req=783210cd",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallResult session=ca5c6e35 req=90a47ff3",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallRequest session=ca5c6e35 req=7638aaa1",
+      "[guardian] -> allow",
+      "[guardian] steps/toolCallResult session=ca5c6e35 req=578a711f",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow",
+      "[guardian] -> allow"
+    ],
+    "tools_offered": [
+      "Agent",
+      "Bash",
+      "Edit",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Read",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "Skill",
+      "ToolSearch",
+      "Workflow",
+      "DeferredToolPlaceholder",
+      "Write"
+    ],
+    "hook_text_sent_with_result": [],
+    "approver_prompts": [],
+    "claude_binary_version": "2.1.317",
+    "model_got_tool_result": true,
+    "model_saw_real_output_marker": true,
+    "model_saw_replacement": false,
+    "model_tool_result_is_error": false,
+    "model_tool_result_text": "The file <REPORT>\\project\\work\\seed.txt has been updated successfully. (file state is current in your context \u2014 no need to Read it back)",
+    "model_final_answer": "Done.",
+    "real_model_calls": null
+  }
+]

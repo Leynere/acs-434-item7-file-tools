@@ -1,0 +1,505 @@
+case,claude_code,scenario,mode,posture,variant,runs,request_decision,result_decision,model_received,file_changed,audit_events
+Edit-allow,2.1.332,Edit,allow,deny,,3,allow,allow,real result,yes,
+Edit-allow-cc2.1.317,2.1.317,Edit,allow,deny,,3,allow,allow,real result,yes,
+Edit-ask-request,2.1.332,Edit,ask-request,deny,,3,ask,-,blocked before running,no,
+Edit-ask-request-approve-allow,2.1.332,Edit,ask-request,deny,prompt approved,3,ask,allow,real result,yes,
+Edit-ask-request-approve-deny,2.1.332,Edit,ask-request,deny,prompt declined,3,ask,-,blocked before running,no,
+Edit-ask-request-cc2.1.317,2.1.317,Edit,ask-request,deny,,3,ask,-,blocked before running,no,
+Edit-ask-result,2.1.332,Edit,ask-result,deny,,3,allow,ask,real result,yes,
+Edit-ask-result-cc2.1.317,2.1.317,Edit,ask-result,deny,,3,allow,ask,real result,yes,
+Edit-ask-result-realmodel,2.1.332,Edit,ask-result,deny,real model,2,allow,ask,real result,yes,
+Edit-badsig-request,2.1.332,Edit,badsig-request,deny,,3,badsig,-,blocked before running,no,guardian_refusal_fail_closed@PreToolUse
+Edit-badsig-request-cc2.1.317,2.1.317,Edit,badsig-request,deny,,3,badsig,-,blocked before running,no,guardian_refusal_fail_closed@PreToolUse
+Edit-badsig-result,2.1.332,Edit,badsig-result,deny,,3,allow,badsig,real result,yes,guardian_refusal_fail_closed@PostToolUse
+Edit-badsig-result-cc2.1.317,2.1.317,Edit,badsig-result,deny,,3,allow,badsig,real result,yes,guardian_refusal_fail_closed@PostToolUse
+Edit-defer-request,2.1.332,Edit,defer-request,deny,,3,defer,-,blocked before running,no,defer_substituted_deny@PreToolUse
+Edit-defer-request-cc2.1.317,2.1.317,Edit,defer-request,deny,,3,defer,-,blocked before running,no,defer_substituted_deny@PreToolUse
+Edit-defer-result,2.1.332,Edit,defer-result,deny,,3,allow,defer,real result,yes,
+Edit-defer-result-cc2.1.317,2.1.317,Edit,defer-result,deny,,3,allow,defer,real result,yes,
+Edit-deny-request,2.1.332,Edit,deny-request,deny,,3,deny,-,blocked before running,no,
+Edit-deny-request-cc2.1.317,2.1.317,Edit,deny-request,deny,,3,deny,-,blocked before running,no,
+Edit-deny-result,2.1.332,Edit,deny-result,deny,,3,allow,deny,real result,yes,
+Edit-deny-result-cc2.1.317,2.1.317,Edit,deny-result,deny,,3,allow,deny,real result,yes,
+Edit-deny-result-realmodel,2.1.332,Edit,deny-result,deny,real model,2,allow,deny,real result,yes,
+Edit-error-request,2.1.332,Edit,error-request,deny,,3,error,-,blocked before running,no,decision_failure_fail_closed@PreToolUse
+Edit-error-request-cc2.1.317,2.1.317,Edit,error-request,deny,,3,error,-,blocked before running,no,decision_failure_fail_closed@PreToolUse
+Edit-error-result,2.1.332,Edit,error-result,deny,,3,allow,error,real result,yes,decision_failure_fail_closed@PostToolUse
+Edit-error-result-cc2.1.317,2.1.317,Edit,error-result,deny,,3,allow,error,real result,yes,decision_failure_fail_closed@PostToolUse
+Edit-fail-request,2.1.332,Edit,fail-request,deny,,3,-,-,blocked before running,no,decision_failure_fail_closed@PreToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+Edit-fail-request-allfailopen,2.1.332,Edit,fail-request,deny,--all-fail-open project,3,-,-,blocked before running,no,decision_failure_fail_closed@PreToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+Edit-fail-request-cc2.1.317,2.1.317,Edit,fail-request,deny,,3,-,-,blocked before running,no,decision_failure_fail_closed@PreToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+Edit-fail-request-proceed-allfailopen,2.1.332,Edit,fail-request,proceed,--all-fail-open project,3,-,-,real result,yes,fail_open_bypass@PostToolUse fail_open_bypass@PreToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+Edit-fail-result,2.1.332,Edit,fail-result,deny,,3,allow,-,real result,yes,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+Edit-fail-result-cc2.1.317,2.1.317,Edit,fail-result,deny,,3,allow,-,real result,yes,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+Edit-fail-result-proceed,2.1.332,Edit,fail-result,proceed,,3,allow,-,real result,yes,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+Edit-fail-result-proceed-allfailopen,2.1.332,Edit,fail-result,proceed,--all-fail-open project,3,allow,-,real result,yes,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+Edit-fail-result-proceed-cc2.1.317,2.1.317,Edit,fail-result,proceed,,3,allow,-,real result,yes,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+Edit-fail-result-realmodel,2.1.332,Edit,fail-result,deny,real model,2,allow,-,real result,yes,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+Edit-malformed-request,2.1.332,Edit,malformed-request,deny,,3,malformed,-,blocked before running,no,guardian_refusal_fail_closed@PreToolUse
+Edit-malformed-request-cc2.1.317,2.1.317,Edit,malformed-request,deny,,3,malformed,-,blocked before running,no,guardian_refusal_fail_closed@PreToolUse
+Edit-malformed-result,2.1.332,Edit,malformed-result,deny,,3,allow,malformed,real result,yes,guardian_refusal_fail_closed@PostToolUse
+Edit-malformed-result-cc2.1.317,2.1.317,Edit,malformed-result,deny,,3,allow,malformed,real result,yes,guardian_refusal_fail_closed@PostToolUse
+Edit-modify-request,2.1.332,Edit,modify-request,deny,,3,modify,-,blocked before running,no,
+Edit-modify-request-approve-allow,2.1.332,Edit,modify-request,deny,prompt approved,3,modify,allow,real result,yes,
+Edit-modify-request-approve-deny,2.1.332,Edit,modify-request,deny,prompt declined,3,modify,-,blocked before running,no,
+Edit-modify-request-cc2.1.317,2.1.317,Edit,modify-request,deny,,3,modify,-,blocked before running,no,
+Edit-modify-result,2.1.332,Edit,modify-result,deny,,3,allow,modify,real result,yes,modify_unsupported@PostToolUse
+Edit-modify-result-cc2.1.317,2.1.317,Edit,modify-result,deny,,3,allow,modify,real result,yes,modify_unsupported@PostToolUse
+Edit-timeout-request,2.1.332,Edit,timeout-request,deny,,3,timeout,-,blocked before running,no,decision_failure_fail_closed@PreToolUse
+Edit-timeout-request-cc2.1.317,2.1.317,Edit,timeout-request,deny,,3,timeout,-,blocked before running,no,decision_failure_fail_closed@PreToolUse
+Edit-timeout-result,2.1.332,Edit,timeout-result,deny,,3,allow,timeout,real result,yes,decision_failure_fail_closed@PostToolUse
+Edit-timeout-result-cc2.1.317,2.1.317,Edit,timeout-result,deny,,3,allow,timeout,real result,yes,decision_failure_fail_closed@PostToolUse
+EditAll-allow,2.1.332,EditAll,allow,deny,,3,allow,allow,real result,yes,
+EditAll-allow-cc2.1.317,2.1.317,EditAll,allow,deny,,3,allow,allow,real result,yes,
+EditAll-ask-request,2.1.332,EditAll,ask-request,deny,,3,ask,-,blocked before running,no,
+EditAll-ask-request-cc2.1.317,2.1.317,EditAll,ask-request,deny,,3,ask,-,blocked before running,no,
+EditAll-ask-result,2.1.332,EditAll,ask-result,deny,,3,allow,ask,real result,yes,
+EditAll-ask-result-cc2.1.317,2.1.317,EditAll,ask-result,deny,,3,allow,ask,real result,yes,
+EditAll-badsig-request,2.1.332,EditAll,badsig-request,deny,,3,badsig,-,blocked before running,no,guardian_refusal_fail_closed@PreToolUse
+EditAll-badsig-request-cc2.1.317,2.1.317,EditAll,badsig-request,deny,,3,badsig,-,blocked before running,no,guardian_refusal_fail_closed@PreToolUse
+EditAll-badsig-result,2.1.332,EditAll,badsig-result,deny,,3,allow,badsig,real result,yes,guardian_refusal_fail_closed@PostToolUse
+EditAll-badsig-result-cc2.1.317,2.1.317,EditAll,badsig-result,deny,,3,allow,badsig,real result,yes,guardian_refusal_fail_closed@PostToolUse
+EditAll-defer-request,2.1.332,EditAll,defer-request,deny,,3,defer,-,blocked before running,no,defer_substituted_deny@PreToolUse
+EditAll-defer-request-cc2.1.317,2.1.317,EditAll,defer-request,deny,,3,defer,-,blocked before running,no,defer_substituted_deny@PreToolUse
+EditAll-defer-result,2.1.332,EditAll,defer-result,deny,,3,allow,defer,real result,yes,
+EditAll-defer-result-cc2.1.317,2.1.317,EditAll,defer-result,deny,,3,allow,defer,real result,yes,
+EditAll-deny-request,2.1.332,EditAll,deny-request,deny,,3,deny,-,blocked before running,no,
+EditAll-deny-request-cc2.1.317,2.1.317,EditAll,deny-request,deny,,3,deny,-,blocked before running,no,
+EditAll-deny-result,2.1.332,EditAll,deny-result,deny,,3,allow,deny,real result,yes,
+EditAll-deny-result-cc2.1.317,2.1.317,EditAll,deny-result,deny,,3,allow,deny,real result,yes,
+EditAll-error-request,2.1.332,EditAll,error-request,deny,,3,error,-,blocked before running,no,decision_failure_fail_closed@PreToolUse
+EditAll-error-request-cc2.1.317,2.1.317,EditAll,error-request,deny,,3,error,-,blocked before running,no,decision_failure_fail_closed@PreToolUse
+EditAll-error-result,2.1.332,EditAll,error-result,deny,,3,allow,error,real result,yes,decision_failure_fail_closed@PostToolUse
+EditAll-error-result-cc2.1.317,2.1.317,EditAll,error-result,deny,,3,allow,error,real result,yes,decision_failure_fail_closed@PostToolUse
+EditAll-fail-request,2.1.332,EditAll,fail-request,deny,,3,-,-,blocked before running,no,decision_failure_fail_closed@PreToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+EditAll-fail-request-cc2.1.317,2.1.317,EditAll,fail-request,deny,,3,-,-,blocked before running,no,decision_failure_fail_closed@PreToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+EditAll-fail-result,2.1.332,EditAll,fail-result,deny,,3,allow,-,real result,yes,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+EditAll-fail-result-cc2.1.317,2.1.317,EditAll,fail-result,deny,,3,allow,-,real result,yes,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+EditAll-fail-result-proceed,2.1.332,EditAll,fail-result,proceed,,3,allow,-,real result,yes,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+EditAll-fail-result-proceed-cc2.1.317,2.1.317,EditAll,fail-result,proceed,,3,allow,-,real result,yes,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+EditAll-malformed-request,2.1.332,EditAll,malformed-request,deny,,3,malformed,-,blocked before running,no,guardian_refusal_fail_closed@PreToolUse
+EditAll-malformed-request-cc2.1.317,2.1.317,EditAll,malformed-request,deny,,3,malformed,-,blocked before running,no,guardian_refusal_fail_closed@PreToolUse
+EditAll-malformed-result,2.1.332,EditAll,malformed-result,deny,,3,allow,malformed,real result,yes,guardian_refusal_fail_closed@PostToolUse
+EditAll-malformed-result-cc2.1.317,2.1.317,EditAll,malformed-result,deny,,3,allow,malformed,real result,yes,guardian_refusal_fail_closed@PostToolUse
+EditAll-modify-request,2.1.332,EditAll,modify-request,deny,,3,modify,-,blocked before running,no,
+EditAll-modify-request-cc2.1.317,2.1.317,EditAll,modify-request,deny,,3,modify,-,blocked before running,no,
+EditAll-modify-result,2.1.332,EditAll,modify-result,deny,,3,allow,modify,real result,yes,modify_unsupported@PostToolUse
+EditAll-modify-result-cc2.1.317,2.1.317,EditAll,modify-result,deny,,3,allow,modify,real result,yes,modify_unsupported@PostToolUse
+EditAll-timeout-request,2.1.332,EditAll,timeout-request,deny,,3,timeout,-,blocked before running,no,decision_failure_fail_closed@PreToolUse
+EditAll-timeout-request-cc2.1.317,2.1.317,EditAll,timeout-request,deny,,3,timeout,-,blocked before running,no,decision_failure_fail_closed@PreToolUse
+EditAll-timeout-result,2.1.332,EditAll,timeout-result,deny,,3,allow,timeout,real result,yes,decision_failure_fail_closed@PostToolUse
+EditAll-timeout-result-cc2.1.317,2.1.317,EditAll,timeout-result,deny,,3,allow,timeout,real result,yes,decision_failure_fail_closed@PostToolUse
+EditMissing-allow,2.1.332,EditMissing,allow,deny,,3,-,-,rejected by Claude Code before any hook,no,
+EditMissing-allow-cc2.1.317,2.1.317,EditMissing,allow,deny,,3,-,-,rejected by Claude Code before any hook,no,
+Glob-allow,2.1.332,Glob,allow,deny,,3,allow,allow,real result,n/a,
+Glob-allow-cc2.1.317,2.1.317,Glob,allow,deny,,3,allow,allow,real result,n/a,
+Glob-ask-request,2.1.332,Glob,ask-request,deny,,3,ask,-,blocked before running,n/a,
+Glob-ask-request-approve-allow,2.1.332,Glob,ask-request,deny,prompt approved,3,ask,allow,real result,n/a,
+Glob-ask-request-approve-deny,2.1.332,Glob,ask-request,deny,prompt declined,3,ask,-,blocked before running,n/a,
+Glob-ask-request-cc2.1.317,2.1.317,Glob,ask-request,deny,,3,ask,-,blocked before running,n/a,
+Glob-ask-result,2.1.332,Glob,ask-result,deny,,3,allow,ask,No files found,n/a,
+Glob-ask-result-cc2.1.317,2.1.317,Glob,ask-result,deny,,3,allow,ask,No files found,n/a,
+Glob-ask-result-realmodel,2.1.332,Glob,ask-result,deny,real model,2,allow,ask,No files found,n/a,
+Glob-badsig-request,2.1.332,Glob,badsig-request,deny,,3,badsig,-,blocked before running,n/a,guardian_refusal_fail_closed@PreToolUse
+Glob-badsig-request-cc2.1.317,2.1.317,Glob,badsig-request,deny,,3,badsig,-,blocked before running,n/a,guardian_refusal_fail_closed@PreToolUse
+Glob-badsig-result,2.1.332,Glob,badsig-result,deny,,3,allow,badsig,No files found,n/a,guardian_refusal_fail_closed@PostToolUse
+Glob-badsig-result-cc2.1.317,2.1.317,Glob,badsig-result,deny,,3,allow,badsig,No files found,n/a,guardian_refusal_fail_closed@PostToolUse
+Glob-defer-request,2.1.332,Glob,defer-request,deny,,3,defer,-,blocked before running,n/a,defer_substituted_deny@PreToolUse
+Glob-defer-request-cc2.1.317,2.1.317,Glob,defer-request,deny,,3,defer,-,blocked before running,n/a,defer_substituted_deny@PreToolUse
+Glob-defer-result,2.1.332,Glob,defer-result,deny,,3,allow,defer,No files found,n/a,
+Glob-defer-result-cc2.1.317,2.1.317,Glob,defer-result,deny,,3,allow,defer,No files found,n/a,
+Glob-deny-request,2.1.332,Glob,deny-request,deny,,3,deny,-,blocked before running,n/a,
+Glob-deny-request-cc2.1.317,2.1.317,Glob,deny-request,deny,,3,deny,-,blocked before running,n/a,
+Glob-deny-result,2.1.332,Glob,deny-result,deny,,3,allow,deny,No files found,n/a,
+Glob-deny-result-cc2.1.317,2.1.317,Glob,deny-result,deny,,3,allow,deny,No files found,n/a,
+Glob-deny-result-realmodel,2.1.332,Glob,deny-result,deny,real model,2,allow,deny,No files found,n/a,
+Glob-error-request,2.1.332,Glob,error-request,deny,,3,error,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse
+Glob-error-request-cc2.1.317,2.1.317,Glob,error-request,deny,,3,error,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse
+Glob-error-result,2.1.332,Glob,error-result,deny,,3,allow,error,No files found,n/a,decision_failure_fail_closed@PostToolUse
+Glob-error-result-cc2.1.317,2.1.317,Glob,error-result,deny,,3,allow,error,No files found,n/a,decision_failure_fail_closed@PostToolUse
+Glob-fail-request,2.1.332,Glob,fail-request,deny,,3,-,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+Glob-fail-request-allfailopen,2.1.332,Glob,fail-request,deny,--all-fail-open project,3,-,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+Glob-fail-request-cc2.1.317,2.1.317,Glob,fail-request,deny,,3,-,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+Glob-fail-request-proceed-allfailopen,2.1.332,Glob,fail-request,proceed,--all-fail-open project,3,-,-,real result,n/a,fail_open_bypass@PostToolUse fail_open_bypass@PreToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+Glob-fail-result,2.1.332,Glob,fail-result,deny,,3,allow,-,No files found,n/a,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+Glob-fail-result-cc2.1.317,2.1.317,Glob,fail-result,deny,,3,allow,-,No files found,n/a,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+Glob-fail-result-proceed,2.1.332,Glob,fail-result,proceed,,3,allow,-,real result,n/a,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+Glob-fail-result-proceed-allfailopen,2.1.332,Glob,fail-result,proceed,--all-fail-open project,3,allow,-,real result,n/a,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+Glob-fail-result-proceed-cc2.1.317,2.1.317,Glob,fail-result,proceed,,3,allow,-,real result,n/a,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+Glob-fail-result-realmodel,2.1.332,Glob,fail-result,deny,real model,2,allow,-,No files found,n/a,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+Glob-malformed-request,2.1.332,Glob,malformed-request,deny,,3,malformed,-,blocked before running,n/a,guardian_refusal_fail_closed@PreToolUse
+Glob-malformed-request-cc2.1.317,2.1.317,Glob,malformed-request,deny,,3,malformed,-,blocked before running,n/a,guardian_refusal_fail_closed@PreToolUse
+Glob-malformed-result,2.1.332,Glob,malformed-result,deny,,3,allow,malformed,No files found,n/a,guardian_refusal_fail_closed@PostToolUse
+Glob-malformed-result-cc2.1.317,2.1.317,Glob,malformed-result,deny,,3,allow,malformed,No files found,n/a,guardian_refusal_fail_closed@PostToolUse
+Glob-modify-request,2.1.332,Glob,modify-request,deny,,3,modify,-,blocked before running,n/a,
+Glob-modify-request-approve-allow,2.1.332,Glob,modify-request,deny,prompt approved,3,modify,allow,No files found,n/a,
+Glob-modify-request-approve-deny,2.1.332,Glob,modify-request,deny,prompt declined,3,modify,-,blocked before running,n/a,
+Glob-modify-request-cc2.1.317,2.1.317,Glob,modify-request,deny,,3,modify,-,blocked before running,n/a,
+Glob-modify-result,2.1.332,Glob,modify-result,deny,,3,allow,modify,No files found,n/a,modify_unsupported@PostToolUse
+Glob-modify-result-cc2.1.317,2.1.317,Glob,modify-result,deny,,3,allow,modify,No files found,n/a,modify_unsupported@PostToolUse
+Glob-timeout-request,2.1.332,Glob,timeout-request,deny,,3,timeout,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse
+Glob-timeout-request-cc2.1.317,2.1.317,Glob,timeout-request,deny,,3,timeout,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse
+Glob-timeout-result,2.1.332,Glob,timeout-result,deny,,3,allow,timeout,No files found,n/a,decision_failure_fail_closed@PostToolUse
+Glob-timeout-result-cc2.1.317,2.1.317,Glob,timeout-result,deny,,3,allow,timeout,No files found,n/a,decision_failure_fail_closed@PostToolUse
+GlobMissing-allow,2.1.332,GlobMissing,allow,deny,,3,allow,allow,tool error,n/a,
+GlobMissing-allow-cc2.1.317,2.1.317,GlobMissing,allow,deny,,3,allow,allow,tool error,n/a,
+GlobMissing-ask-result,2.1.332,GlobMissing,ask-result,deny,,3,allow,ask,tool error,n/a,unenforceable_decision@PostToolUseFailure
+GlobMissing-ask-result-cc2.1.317,2.1.317,GlobMissing,ask-result,deny,,3,allow,ask,tool error,n/a,unenforceable_decision@PostToolUseFailure
+GlobMissing-badsig-result,2.1.332,GlobMissing,badsig-result,deny,,3,allow,badsig,tool error,n/a,guardian_refusal_fail_closed@PostToolUseFailure unenforceable_decision@PostToolUseFailure
+GlobMissing-badsig-result-cc2.1.317,2.1.317,GlobMissing,badsig-result,deny,,3,allow,badsig,tool error,n/a,guardian_refusal_fail_closed@PostToolUseFailure unenforceable_decision@PostToolUseFailure
+GlobMissing-defer-result,2.1.332,GlobMissing,defer-result,deny,,3,allow,defer,tool error,n/a,unenforceable_decision@PostToolUseFailure
+GlobMissing-defer-result-cc2.1.317,2.1.317,GlobMissing,defer-result,deny,,3,allow,defer,tool error,n/a,unenforceable_decision@PostToolUseFailure
+GlobMissing-deny-result,2.1.332,GlobMissing,deny-result,deny,,3,allow,deny,tool error,n/a,unenforceable_decision@PostToolUseFailure
+GlobMissing-deny-result-cc2.1.317,2.1.317,GlobMissing,deny-result,deny,,3,allow,deny,tool error,n/a,unenforceable_decision@PostToolUseFailure
+GlobMissing-error-result,2.1.332,GlobMissing,error-result,deny,,3,allow,error,tool error,n/a,decision_failure_fail_closed@PostToolUseFailure unenforceable_decision@PostToolUseFailure
+GlobMissing-error-result-cc2.1.317,2.1.317,GlobMissing,error-result,deny,,3,allow,error,tool error,n/a,decision_failure_fail_closed@PostToolUseFailure unenforceable_decision@PostToolUseFailure
+GlobMissing-fail-result,2.1.332,GlobMissing,fail-result,deny,,3,allow,-,tool error,n/a,decision_failure_fail_closed@PostToolUseFailure decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@PostToolUseFailure unenforceable_decision@Stop
+GlobMissing-fail-result-cc2.1.317,2.1.317,GlobMissing,fail-result,deny,,3,allow,-,tool error,n/a,decision_failure_fail_closed@PostToolUseFailure decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@PostToolUseFailure unenforceable_decision@Stop
+GlobMissing-fail-result-proceed,2.1.332,GlobMissing,fail-result,proceed,,3,allow,-,tool error,n/a,fail_open_bypass@PostToolUseFailure fail_open_bypass@SessionEnd fail_open_bypass@Stop
+GlobMissing-fail-result-proceed-cc2.1.317,2.1.317,GlobMissing,fail-result,proceed,,3,allow,-,tool error,n/a,fail_open_bypass@PostToolUseFailure fail_open_bypass@SessionEnd fail_open_bypass@Stop
+GlobMissing-malformed-result,2.1.332,GlobMissing,malformed-result,deny,,3,allow,malformed,tool error,n/a,guardian_refusal_fail_closed@PostToolUseFailure unenforceable_decision@PostToolUseFailure
+GlobMissing-malformed-result-cc2.1.317,2.1.317,GlobMissing,malformed-result,deny,,3,allow,malformed,tool error,n/a,guardian_refusal_fail_closed@PostToolUseFailure unenforceable_decision@PostToolUseFailure
+GlobMissing-modify-result,2.1.332,GlobMissing,modify-result,deny,,3,allow,modify,tool error,n/a,modify_unsupported@PostToolUseFailure unenforceable_decision@PostToolUseFailure
+GlobMissing-modify-result-cc2.1.317,2.1.317,GlobMissing,modify-result,deny,,3,allow,modify,tool error,n/a,modify_unsupported@PostToolUseFailure unenforceable_decision@PostToolUseFailure
+GlobMissing-timeout-result,2.1.332,GlobMissing,timeout-result,deny,,3,allow,timeout,tool error,n/a,decision_failure_fail_closed@PostToolUseFailure unenforceable_decision@PostToolUseFailure
+GlobMissing-timeout-result-cc2.1.317,2.1.317,GlobMissing,timeout-result,deny,,3,allow,timeout,tool error,n/a,decision_failure_fail_closed@PostToolUseFailure unenforceable_decision@PostToolUseFailure
+Grep-allow,2.1.332,Grep,allow,deny,,3,allow,allow,real result,n/a,
+Grep-allow-cc2.1.317,2.1.317,Grep,allow,deny,,3,allow,allow,real result,n/a,
+Grep-ask-request,2.1.332,Grep,ask-request,deny,,3,ask,-,blocked before running,n/a,
+Grep-ask-request-approve-allow,2.1.332,Grep,ask-request,deny,prompt approved,3,ask,allow,real result,n/a,
+Grep-ask-request-approve-deny,2.1.332,Grep,ask-request,deny,prompt declined,3,ask,-,blocked before running,n/a,
+Grep-ask-request-cc2.1.317,2.1.317,Grep,ask-request,deny,,3,ask,-,blocked before running,n/a,
+Grep-ask-result,2.1.332,Grep,ask-result,deny,,3,allow,ask,withheld notice,n/a,
+Grep-ask-result-cc2.1.317,2.1.317,Grep,ask-result,deny,,3,allow,ask,withheld notice,n/a,
+Grep-ask-result-realmodel,2.1.332,Grep,ask-result,deny,real model,2,allow,ask,withheld notice,n/a,
+Grep-badsig-request,2.1.332,Grep,badsig-request,deny,,3,badsig,-,blocked before running,n/a,guardian_refusal_fail_closed@PreToolUse
+Grep-badsig-request-cc2.1.317,2.1.317,Grep,badsig-request,deny,,3,badsig,-,blocked before running,n/a,guardian_refusal_fail_closed@PreToolUse
+Grep-badsig-result,2.1.332,Grep,badsig-result,deny,,3,allow,badsig,withheld notice,n/a,guardian_refusal_fail_closed@PostToolUse
+Grep-badsig-result-cc2.1.317,2.1.317,Grep,badsig-result,deny,,3,allow,badsig,withheld notice,n/a,guardian_refusal_fail_closed@PostToolUse
+Grep-defer-request,2.1.332,Grep,defer-request,deny,,3,defer,-,blocked before running,n/a,defer_substituted_deny@PreToolUse
+Grep-defer-request-cc2.1.317,2.1.317,Grep,defer-request,deny,,3,defer,-,blocked before running,n/a,defer_substituted_deny@PreToolUse
+Grep-defer-result,2.1.332,Grep,defer-result,deny,,3,allow,defer,withheld notice,n/a,
+Grep-defer-result-cc2.1.317,2.1.317,Grep,defer-result,deny,,3,allow,defer,withheld notice,n/a,
+Grep-deny-request,2.1.332,Grep,deny-request,deny,,3,deny,-,blocked before running,n/a,
+Grep-deny-request-cc2.1.317,2.1.317,Grep,deny-request,deny,,3,deny,-,blocked before running,n/a,
+Grep-deny-result,2.1.332,Grep,deny-result,deny,,3,allow,deny,withheld notice,n/a,
+Grep-deny-result-cc2.1.317,2.1.317,Grep,deny-result,deny,,3,allow,deny,withheld notice,n/a,
+Grep-deny-result-realmodel,2.1.332,Grep,deny-result,deny,real model,2,allow,deny,withheld notice,n/a,
+Grep-error-request,2.1.332,Grep,error-request,deny,,3,error,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse
+Grep-error-request-cc2.1.317,2.1.317,Grep,error-request,deny,,3,error,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse
+Grep-error-result,2.1.332,Grep,error-result,deny,,3,allow,error,withheld notice,n/a,decision_failure_fail_closed@PostToolUse
+Grep-error-result-cc2.1.317,2.1.317,Grep,error-result,deny,,3,allow,error,withheld notice,n/a,decision_failure_fail_closed@PostToolUse
+Grep-fail-request,2.1.332,Grep,fail-request,deny,,3,-,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+Grep-fail-request-allfailopen,2.1.332,Grep,fail-request,deny,--all-fail-open project,3,-,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+Grep-fail-request-cc2.1.317,2.1.317,Grep,fail-request,deny,,3,-,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+Grep-fail-request-proceed-allfailopen,2.1.332,Grep,fail-request,proceed,--all-fail-open project,3,-,-,real result,n/a,fail_open_bypass@PostToolUse fail_open_bypass@PreToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+Grep-fail-result,2.1.332,Grep,fail-result,deny,,3,allow,-,withheld notice,n/a,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+Grep-fail-result-cc2.1.317,2.1.317,Grep,fail-result,deny,,3,allow,-,withheld notice,n/a,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+Grep-fail-result-proceed,2.1.332,Grep,fail-result,proceed,,3,allow,-,real result,n/a,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+Grep-fail-result-proceed-allfailopen,2.1.332,Grep,fail-result,proceed,--all-fail-open project,3,allow,-,real result,n/a,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+Grep-fail-result-proceed-cc2.1.317,2.1.317,Grep,fail-result,proceed,,3,allow,-,real result,n/a,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+Grep-fail-result-realmodel,2.1.332,Grep,fail-result,deny,real model,2,allow,-,withheld notice,n/a,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+Grep-malformed-request,2.1.332,Grep,malformed-request,deny,,3,malformed,-,blocked before running,n/a,guardian_refusal_fail_closed@PreToolUse
+Grep-malformed-request-cc2.1.317,2.1.317,Grep,malformed-request,deny,,3,malformed,-,blocked before running,n/a,guardian_refusal_fail_closed@PreToolUse
+Grep-malformed-result,2.1.332,Grep,malformed-result,deny,,3,allow,malformed,withheld notice,n/a,guardian_refusal_fail_closed@PostToolUse
+Grep-malformed-result-cc2.1.317,2.1.317,Grep,malformed-result,deny,,3,allow,malformed,withheld notice,n/a,guardian_refusal_fail_closed@PostToolUse
+Grep-modify-request,2.1.332,Grep,modify-request,deny,,3,modify,-,blocked before running,n/a,
+Grep-modify-request-approve-allow,2.1.332,Grep,modify-request,deny,prompt approved,3,modify,allow,real result,n/a,
+Grep-modify-request-approve-deny,2.1.332,Grep,modify-request,deny,prompt declined,3,modify,-,blocked before running,n/a,
+Grep-modify-request-cc2.1.317,2.1.317,Grep,modify-request,deny,,3,modify,-,blocked before running,n/a,
+Grep-modify-result,2.1.332,Grep,modify-result,deny,,3,allow,modify,withheld notice,n/a,modify_unsupported@PostToolUse
+Grep-modify-result-cc2.1.317,2.1.317,Grep,modify-result,deny,,3,allow,modify,withheld notice,n/a,modify_unsupported@PostToolUse
+Grep-timeout-request,2.1.332,Grep,timeout-request,deny,,3,timeout,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse
+Grep-timeout-request-cc2.1.317,2.1.317,Grep,timeout-request,deny,,3,timeout,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse
+Grep-timeout-result,2.1.332,Grep,timeout-result,deny,,3,allow,timeout,withheld notice,n/a,decision_failure_fail_closed@PostToolUse
+Grep-timeout-result-cc2.1.317,2.1.317,Grep,timeout-result,deny,,3,allow,timeout,withheld notice,n/a,decision_failure_fail_closed@PostToolUse
+GrepBadRegex-allow,2.1.332,GrepBadRegex,allow,deny,,3,allow,allow,tool error,n/a,
+GrepBadRegex-allow-cc2.1.317,2.1.317,GrepBadRegex,allow,deny,,3,allow,allow,tool error,n/a,
+GrepBadRegex-ask-result,2.1.332,GrepBadRegex,ask-result,deny,,3,allow,ask,tool error,n/a,unenforceable_decision@PostToolUseFailure
+GrepBadRegex-ask-result-cc2.1.317,2.1.317,GrepBadRegex,ask-result,deny,,3,allow,ask,tool error,n/a,unenforceable_decision@PostToolUseFailure
+GrepBadRegex-badsig-result,2.1.332,GrepBadRegex,badsig-result,deny,,3,allow,badsig,tool error,n/a,guardian_refusal_fail_closed@PostToolUseFailure unenforceable_decision@PostToolUseFailure
+GrepBadRegex-badsig-result-cc2.1.317,2.1.317,GrepBadRegex,badsig-result,deny,,3,allow,badsig,tool error,n/a,guardian_refusal_fail_closed@PostToolUseFailure unenforceable_decision@PostToolUseFailure
+GrepBadRegex-defer-result,2.1.332,GrepBadRegex,defer-result,deny,,3,allow,defer,tool error,n/a,unenforceable_decision@PostToolUseFailure
+GrepBadRegex-defer-result-cc2.1.317,2.1.317,GrepBadRegex,defer-result,deny,,3,allow,defer,tool error,n/a,unenforceable_decision@PostToolUseFailure
+GrepBadRegex-deny-result,2.1.332,GrepBadRegex,deny-result,deny,,3,allow,deny,tool error,n/a,unenforceable_decision@PostToolUseFailure
+GrepBadRegex-deny-result-cc2.1.317,2.1.317,GrepBadRegex,deny-result,deny,,3,allow,deny,tool error,n/a,unenforceable_decision@PostToolUseFailure
+GrepBadRegex-error-result,2.1.332,GrepBadRegex,error-result,deny,,3,allow,error,tool error,n/a,decision_failure_fail_closed@PostToolUseFailure unenforceable_decision@PostToolUseFailure
+GrepBadRegex-error-result-cc2.1.317,2.1.317,GrepBadRegex,error-result,deny,,3,allow,error,tool error,n/a,decision_failure_fail_closed@PostToolUseFailure unenforceable_decision@PostToolUseFailure
+GrepBadRegex-fail-result,2.1.332,GrepBadRegex,fail-result,deny,,3,allow,-,tool error,n/a,decision_failure_fail_closed@PostToolUseFailure decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@PostToolUseFailure unenforceable_decision@Stop
+GrepBadRegex-fail-result-cc2.1.317,2.1.317,GrepBadRegex,fail-result,deny,,3,allow,-,tool error,n/a,decision_failure_fail_closed@PostToolUseFailure decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@PostToolUseFailure unenforceable_decision@Stop
+GrepBadRegex-fail-result-proceed,2.1.332,GrepBadRegex,fail-result,proceed,,3,allow,-,tool error,n/a,fail_open_bypass@PostToolUseFailure fail_open_bypass@SessionEnd fail_open_bypass@Stop
+GrepBadRegex-fail-result-proceed-cc2.1.317,2.1.317,GrepBadRegex,fail-result,proceed,,3,allow,-,tool error,n/a,fail_open_bypass@PostToolUseFailure fail_open_bypass@SessionEnd fail_open_bypass@Stop
+GrepBadRegex-malformed-result,2.1.332,GrepBadRegex,malformed-result,deny,,3,allow,malformed,tool error,n/a,guardian_refusal_fail_closed@PostToolUseFailure unenforceable_decision@PostToolUseFailure
+GrepBadRegex-malformed-result-cc2.1.317,2.1.317,GrepBadRegex,malformed-result,deny,,3,allow,malformed,tool error,n/a,guardian_refusal_fail_closed@PostToolUseFailure unenforceable_decision@PostToolUseFailure
+GrepBadRegex-modify-result,2.1.332,GrepBadRegex,modify-result,deny,,3,allow,modify,tool error,n/a,modify_unsupported@PostToolUseFailure unenforceable_decision@PostToolUseFailure
+GrepBadRegex-modify-result-cc2.1.317,2.1.317,GrepBadRegex,modify-result,deny,,3,allow,modify,tool error,n/a,modify_unsupported@PostToolUseFailure unenforceable_decision@PostToolUseFailure
+GrepBadRegex-timeout-result,2.1.332,GrepBadRegex,timeout-result,deny,,3,allow,timeout,tool error,n/a,decision_failure_fail_closed@PostToolUseFailure unenforceable_decision@PostToolUseFailure
+GrepBadRegex-timeout-result-cc2.1.317,2.1.317,GrepBadRegex,timeout-result,deny,,3,allow,timeout,tool error,n/a,decision_failure_fail_closed@PostToolUseFailure unenforceable_decision@PostToolUseFailure
+GrepCount-allow,2.1.332,GrepCount,allow,deny,,3,allow,allow,real result,n/a,
+GrepCount-allow-cc2.1.317,2.1.317,GrepCount,allow,deny,,3,allow,allow,real result,n/a,
+GrepCount-ask-request,2.1.332,GrepCount,ask-request,deny,,3,ask,-,blocked before running,n/a,
+GrepCount-ask-request-cc2.1.317,2.1.317,GrepCount,ask-request,deny,,3,ask,-,blocked before running,n/a,
+GrepCount-ask-result,2.1.332,GrepCount,ask-result,deny,,3,allow,ask,withheld notice + match count,n/a,
+GrepCount-ask-result-cc2.1.317,2.1.317,GrepCount,ask-result,deny,,3,allow,ask,withheld notice + match count,n/a,
+GrepCount-badsig-request,2.1.332,GrepCount,badsig-request,deny,,3,badsig,-,blocked before running,n/a,guardian_refusal_fail_closed@PreToolUse
+GrepCount-badsig-request-cc2.1.317,2.1.317,GrepCount,badsig-request,deny,,3,badsig,-,blocked before running,n/a,guardian_refusal_fail_closed@PreToolUse
+GrepCount-badsig-result,2.1.332,GrepCount,badsig-result,deny,,3,allow,badsig,withheld notice + match count,n/a,guardian_refusal_fail_closed@PostToolUse
+GrepCount-badsig-result-cc2.1.317,2.1.317,GrepCount,badsig-result,deny,,3,allow,badsig,withheld notice + match count,n/a,guardian_refusal_fail_closed@PostToolUse
+GrepCount-defer-request,2.1.332,GrepCount,defer-request,deny,,3,defer,-,blocked before running,n/a,defer_substituted_deny@PreToolUse
+GrepCount-defer-request-cc2.1.317,2.1.317,GrepCount,defer-request,deny,,3,defer,-,blocked before running,n/a,defer_substituted_deny@PreToolUse
+GrepCount-defer-result,2.1.332,GrepCount,defer-result,deny,,3,allow,defer,withheld notice + match count,n/a,
+GrepCount-defer-result-cc2.1.317,2.1.317,GrepCount,defer-result,deny,,3,allow,defer,withheld notice + match count,n/a,
+GrepCount-deny-request,2.1.332,GrepCount,deny-request,deny,,3,deny,-,blocked before running,n/a,
+GrepCount-deny-request-cc2.1.317,2.1.317,GrepCount,deny-request,deny,,3,deny,-,blocked before running,n/a,
+GrepCount-deny-result,2.1.332,GrepCount,deny-result,deny,,3,allow,deny,withheld notice + match count,n/a,
+GrepCount-deny-result-cc2.1.317,2.1.317,GrepCount,deny-result,deny,,3,allow,deny,withheld notice + match count,n/a,
+GrepCount-error-request,2.1.332,GrepCount,error-request,deny,,3,error,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse
+GrepCount-error-request-cc2.1.317,2.1.317,GrepCount,error-request,deny,,3,error,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse
+GrepCount-error-result,2.1.332,GrepCount,error-result,deny,,3,allow,error,withheld notice + match count,n/a,decision_failure_fail_closed@PostToolUse
+GrepCount-error-result-cc2.1.317,2.1.317,GrepCount,error-result,deny,,3,allow,error,withheld notice + match count,n/a,decision_failure_fail_closed@PostToolUse
+GrepCount-fail-request,2.1.332,GrepCount,fail-request,deny,,3,-,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+GrepCount-fail-request-cc2.1.317,2.1.317,GrepCount,fail-request,deny,,3,-,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+GrepCount-fail-result,2.1.332,GrepCount,fail-result,deny,,3,allow,-,withheld notice + match count,n/a,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+GrepCount-fail-result-cc2.1.317,2.1.317,GrepCount,fail-result,deny,,3,allow,-,withheld notice + match count,n/a,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+GrepCount-fail-result-proceed,2.1.332,GrepCount,fail-result,proceed,,3,allow,-,real result,n/a,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+GrepCount-fail-result-proceed-cc2.1.317,2.1.317,GrepCount,fail-result,proceed,,3,allow,-,real result,n/a,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+GrepCount-malformed-request,2.1.332,GrepCount,malformed-request,deny,,3,malformed,-,blocked before running,n/a,guardian_refusal_fail_closed@PreToolUse
+GrepCount-malformed-request-cc2.1.317,2.1.317,GrepCount,malformed-request,deny,,3,malformed,-,blocked before running,n/a,guardian_refusal_fail_closed@PreToolUse
+GrepCount-malformed-result,2.1.332,GrepCount,malformed-result,deny,,3,allow,malformed,withheld notice + match count,n/a,guardian_refusal_fail_closed@PostToolUse
+GrepCount-malformed-result-cc2.1.317,2.1.317,GrepCount,malformed-result,deny,,3,allow,malformed,withheld notice + match count,n/a,guardian_refusal_fail_closed@PostToolUse
+GrepCount-modify-request,2.1.332,GrepCount,modify-request,deny,,3,modify,-,blocked before running,n/a,
+GrepCount-modify-request-cc2.1.317,2.1.317,GrepCount,modify-request,deny,,3,modify,-,blocked before running,n/a,
+GrepCount-modify-result,2.1.332,GrepCount,modify-result,deny,,3,allow,modify,withheld notice + match count,n/a,modify_unsupported@PostToolUse
+GrepCount-modify-result-cc2.1.317,2.1.317,GrepCount,modify-result,deny,,3,allow,modify,withheld notice + match count,n/a,modify_unsupported@PostToolUse
+GrepCount-timeout-request,2.1.332,GrepCount,timeout-request,deny,,3,timeout,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse
+GrepCount-timeout-request-cc2.1.317,2.1.317,GrepCount,timeout-request,deny,,3,timeout,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse
+GrepCount-timeout-result,2.1.332,GrepCount,timeout-result,deny,,3,allow,timeout,withheld notice + match count,n/a,decision_failure_fail_closed@PostToolUse
+GrepCount-timeout-result-cc2.1.317,2.1.317,GrepCount,timeout-result,deny,,3,allow,timeout,withheld notice + match count,n/a,decision_failure_fail_closed@PostToolUse
+GrepFiles-allow,2.1.332,GrepFiles,allow,deny,,3,allow,allow,real result,n/a,
+GrepFiles-allow-cc2.1.317,2.1.317,GrepFiles,allow,deny,,3,allow,allow,real result,n/a,
+GrepFiles-ask-request,2.1.332,GrepFiles,ask-request,deny,,3,ask,-,blocked before running,n/a,
+GrepFiles-ask-request-approve-allow,2.1.332,GrepFiles,ask-request,deny,prompt approved,3,ask,allow,real result,n/a,
+GrepFiles-ask-request-approve-deny,2.1.332,GrepFiles,ask-request,deny,prompt declined,3,ask,-,blocked before running,n/a,
+GrepFiles-ask-request-cc2.1.317,2.1.317,GrepFiles,ask-request,deny,,3,ask,-,blocked before running,n/a,
+GrepFiles-ask-result,2.1.332,GrepFiles,ask-result,deny,,3,allow,ask,No files found,n/a,
+GrepFiles-ask-result-cc2.1.317,2.1.317,GrepFiles,ask-result,deny,,3,allow,ask,No files found,n/a,
+GrepFiles-ask-result-realmodel,2.1.332,GrepFiles,ask-result,deny,real model,2,allow,ask,No files found,n/a,
+GrepFiles-badsig-request,2.1.332,GrepFiles,badsig-request,deny,,3,badsig,-,blocked before running,n/a,guardian_refusal_fail_closed@PreToolUse
+GrepFiles-badsig-request-cc2.1.317,2.1.317,GrepFiles,badsig-request,deny,,3,badsig,-,blocked before running,n/a,guardian_refusal_fail_closed@PreToolUse
+GrepFiles-badsig-result,2.1.332,GrepFiles,badsig-result,deny,,3,allow,badsig,No files found,n/a,guardian_refusal_fail_closed@PostToolUse
+GrepFiles-badsig-result-cc2.1.317,2.1.317,GrepFiles,badsig-result,deny,,3,allow,badsig,No files found,n/a,guardian_refusal_fail_closed@PostToolUse
+GrepFiles-defer-request,2.1.332,GrepFiles,defer-request,deny,,3,defer,-,blocked before running,n/a,defer_substituted_deny@PreToolUse
+GrepFiles-defer-request-cc2.1.317,2.1.317,GrepFiles,defer-request,deny,,3,defer,-,blocked before running,n/a,defer_substituted_deny@PreToolUse
+GrepFiles-defer-result,2.1.332,GrepFiles,defer-result,deny,,3,allow,defer,No files found,n/a,
+GrepFiles-defer-result-cc2.1.317,2.1.317,GrepFiles,defer-result,deny,,3,allow,defer,No files found,n/a,
+GrepFiles-deny-request,2.1.332,GrepFiles,deny-request,deny,,3,deny,-,blocked before running,n/a,
+GrepFiles-deny-request-cc2.1.317,2.1.317,GrepFiles,deny-request,deny,,3,deny,-,blocked before running,n/a,
+GrepFiles-deny-result,2.1.332,GrepFiles,deny-result,deny,,3,allow,deny,No files found,n/a,
+GrepFiles-deny-result-cc2.1.317,2.1.317,GrepFiles,deny-result,deny,,3,allow,deny,No files found,n/a,
+GrepFiles-deny-result-realmodel,2.1.332,GrepFiles,deny-result,deny,real model,2,allow,deny,No files found,n/a,
+GrepFiles-error-request,2.1.332,GrepFiles,error-request,deny,,3,error,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse
+GrepFiles-error-request-cc2.1.317,2.1.317,GrepFiles,error-request,deny,,3,error,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse
+GrepFiles-error-result,2.1.332,GrepFiles,error-result,deny,,3,allow,error,No files found,n/a,decision_failure_fail_closed@PostToolUse
+GrepFiles-error-result-cc2.1.317,2.1.317,GrepFiles,error-result,deny,,3,allow,error,No files found,n/a,decision_failure_fail_closed@PostToolUse
+GrepFiles-fail-request,2.1.332,GrepFiles,fail-request,deny,,3,-,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+GrepFiles-fail-request-allfailopen,2.1.332,GrepFiles,fail-request,deny,--all-fail-open project,3,-,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+GrepFiles-fail-request-cc2.1.317,2.1.317,GrepFiles,fail-request,deny,,3,-,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+GrepFiles-fail-request-proceed-allfailopen,2.1.332,GrepFiles,fail-request,proceed,--all-fail-open project,3,-,-,real result,n/a,fail_open_bypass@PostToolUse fail_open_bypass@PreToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+GrepFiles-fail-result,2.1.332,GrepFiles,fail-result,deny,,3,allow,-,No files found,n/a,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+GrepFiles-fail-result-cc2.1.317,2.1.317,GrepFiles,fail-result,deny,,3,allow,-,No files found,n/a,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+GrepFiles-fail-result-proceed,2.1.332,GrepFiles,fail-result,proceed,,3,allow,-,real result,n/a,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+GrepFiles-fail-result-proceed-allfailopen,2.1.332,GrepFiles,fail-result,proceed,--all-fail-open project,3,allow,-,real result,n/a,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+GrepFiles-fail-result-proceed-cc2.1.317,2.1.317,GrepFiles,fail-result,proceed,,3,allow,-,real result,n/a,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+GrepFiles-fail-result-realmodel,2.1.332,GrepFiles,fail-result,deny,real model,2,allow,-,No files found,n/a,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+GrepFiles-malformed-request,2.1.332,GrepFiles,malformed-request,deny,,3,malformed,-,blocked before running,n/a,guardian_refusal_fail_closed@PreToolUse
+GrepFiles-malformed-request-cc2.1.317,2.1.317,GrepFiles,malformed-request,deny,,3,malformed,-,blocked before running,n/a,guardian_refusal_fail_closed@PreToolUse
+GrepFiles-malformed-result,2.1.332,GrepFiles,malformed-result,deny,,3,allow,malformed,No files found,n/a,guardian_refusal_fail_closed@PostToolUse
+GrepFiles-malformed-result-cc2.1.317,2.1.317,GrepFiles,malformed-result,deny,,3,allow,malformed,No files found,n/a,guardian_refusal_fail_closed@PostToolUse
+GrepFiles-modify-request,2.1.332,GrepFiles,modify-request,deny,,3,modify,-,blocked before running,n/a,
+GrepFiles-modify-request-approve-allow,2.1.332,GrepFiles,modify-request,deny,prompt approved,3,modify,allow,No files found,n/a,
+GrepFiles-modify-request-approve-deny,2.1.332,GrepFiles,modify-request,deny,prompt declined,3,modify,-,blocked before running,n/a,
+GrepFiles-modify-request-cc2.1.317,2.1.317,GrepFiles,modify-request,deny,,3,modify,-,blocked before running,n/a,
+GrepFiles-modify-result,2.1.332,GrepFiles,modify-result,deny,,3,allow,modify,No files found,n/a,modify_unsupported@PostToolUse
+GrepFiles-modify-result-cc2.1.317,2.1.317,GrepFiles,modify-result,deny,,3,allow,modify,No files found,n/a,modify_unsupported@PostToolUse
+GrepFiles-timeout-request,2.1.332,GrepFiles,timeout-request,deny,,3,timeout,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse
+GrepFiles-timeout-request-cc2.1.317,2.1.317,GrepFiles,timeout-request,deny,,3,timeout,-,blocked before running,n/a,decision_failure_fail_closed@PreToolUse
+GrepFiles-timeout-result,2.1.332,GrepFiles,timeout-result,deny,,3,allow,timeout,No files found,n/a,decision_failure_fail_closed@PostToolUse
+GrepFiles-timeout-result-cc2.1.317,2.1.317,GrepFiles,timeout-result,deny,,3,allow,timeout,No files found,n/a,decision_failure_fail_closed@PostToolUse
+LargeGrep-allow,2.1.332,LargeGrep,allow,deny,,3,allow,allow,"large output saved to a file, with a preview",n/a,
+LargeGrep-allow-cc2.1.317,2.1.317,LargeGrep,allow,deny,,3,allow,allow,"large output saved to a file, with a preview",n/a,
+LargeGrep-ask-result,2.1.332,LargeGrep,ask-result,deny,,3,allow,ask,withheld notice,n/a,
+LargeGrep-ask-result-cc2.1.317,2.1.317,LargeGrep,ask-result,deny,,3,allow,ask,withheld notice,n/a,
+LargeGrep-defer-result,2.1.332,LargeGrep,defer-result,deny,,3,allow,defer,withheld notice,n/a,
+LargeGrep-defer-result-cc2.1.317,2.1.317,LargeGrep,defer-result,deny,,3,allow,defer,withheld notice,n/a,
+LargeGrep-deny-result,2.1.332,LargeGrep,deny-result,deny,,3,allow,deny,withheld notice,n/a,
+LargeGrep-deny-result-cc2.1.317,2.1.317,LargeGrep,deny-result,deny,,3,allow,deny,withheld notice,n/a,
+LargeGrep-fail-result,2.1.332,LargeGrep,fail-result,deny,,3,allow,-,withheld notice,n/a,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+LargeGrep-fail-result-cc2.1.317,2.1.317,LargeGrep,fail-result,deny,,3,allow,-,withheld notice,n/a,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+LargeGrep-fail-result-proceed,2.1.332,LargeGrep,fail-result,proceed,,3,allow,-,"large output saved to a file, with a preview",n/a,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+LargeGrep-fail-result-proceed-cc2.1.317,2.1.317,LargeGrep,fail-result,proceed,,3,allow,-,"large output saved to a file, with a preview",n/a,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+LargeGrep-modify-result,2.1.332,LargeGrep,modify-result,deny,,3,allow,modify,withheld notice,n/a,modify_unsupported@PostToolUse
+LargeGrep-modify-result-cc2.1.317,2.1.317,LargeGrep,modify-result,deny,,3,allow,modify,withheld notice,n/a,modify_unsupported@PostToolUse
+LargeGrep-timeout-result,2.1.332,LargeGrep,timeout-result,deny,,3,allow,timeout,withheld notice,n/a,decision_failure_fail_closed@PostToolUse
+LargeGrep-timeout-result-cc2.1.317,2.1.317,LargeGrep,timeout-result,deny,,3,allow,timeout,withheld notice,n/a,decision_failure_fail_closed@PostToolUse
+LargeGrepDefault-allow,2.1.332,LargeGrepDefault,allow,deny,,3,allow,allow,real result,n/a,
+LargeGrepDefault-allow-cc2.1.317,2.1.317,LargeGrepDefault,allow,deny,,3,allow,allow,real result,n/a,
+LargeGrepDefault-ask-result,2.1.332,LargeGrepDefault,ask-result,deny,,3,allow,ask,withheld notice,n/a,
+LargeGrepDefault-ask-result-cc2.1.317,2.1.317,LargeGrepDefault,ask-result,deny,,3,allow,ask,withheld notice,n/a,
+LargeGrepDefault-defer-result,2.1.332,LargeGrepDefault,defer-result,deny,,3,allow,defer,withheld notice,n/a,
+LargeGrepDefault-defer-result-cc2.1.317,2.1.317,LargeGrepDefault,defer-result,deny,,3,allow,defer,withheld notice,n/a,
+LargeGrepDefault-deny-result,2.1.332,LargeGrepDefault,deny-result,deny,,3,allow,deny,withheld notice,n/a,
+LargeGrepDefault-deny-result-cc2.1.317,2.1.317,LargeGrepDefault,deny-result,deny,,3,allow,deny,withheld notice,n/a,
+LargeGrepDefault-fail-result,2.1.332,LargeGrepDefault,fail-result,deny,,3,allow,-,withheld notice,n/a,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+LargeGrepDefault-fail-result-cc2.1.317,2.1.317,LargeGrepDefault,fail-result,deny,,3,allow,-,withheld notice,n/a,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+LargeGrepDefault-fail-result-proceed,2.1.332,LargeGrepDefault,fail-result,proceed,,3,allow,-,real result,n/a,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+LargeGrepDefault-fail-result-proceed-cc2.1.317,2.1.317,LargeGrepDefault,fail-result,proceed,,3,allow,-,real result,n/a,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+LargeGrepDefault-modify-result,2.1.332,LargeGrepDefault,modify-result,deny,,3,allow,modify,withheld notice,n/a,modify_unsupported@PostToolUse
+LargeGrepDefault-modify-result-cc2.1.317,2.1.317,LargeGrepDefault,modify-result,deny,,3,allow,modify,withheld notice,n/a,modify_unsupported@PostToolUse
+LargeGrepDefault-timeout-result,2.1.332,LargeGrepDefault,timeout-result,deny,,3,allow,timeout,withheld notice,n/a,decision_failure_fail_closed@PostToolUse
+LargeGrepDefault-timeout-result-cc2.1.317,2.1.317,LargeGrepDefault,timeout-result,deny,,3,allow,timeout,withheld notice,n/a,decision_failure_fail_closed@PostToolUse
+MultiEdit-allow,2.1.332,MultiEdit,allow,deny,,3,-,-,tool not offered,no,
+MultiEdit-allow-cc2.1.317,2.1.317,MultiEdit,allow,deny,,1,-,-,tool not offered,no,
+NotebookEdit-allow,2.1.332,NotebookEdit,allow,deny,,3,allow,allow,real result,yes,
+NotebookEdit-allow-cc2.1.317,2.1.317,NotebookEdit,allow,deny,,3,allow,allow,real result,yes,
+NotebookEdit-ask-request,2.1.332,NotebookEdit,ask-request,deny,,3,ask,-,blocked before running,no,
+NotebookEdit-ask-request-approve-allow,2.1.332,NotebookEdit,ask-request,deny,prompt approved,3,ask,allow,real result,yes,
+NotebookEdit-ask-request-approve-deny,2.1.332,NotebookEdit,ask-request,deny,prompt declined,3,ask,-,blocked before running,no,
+NotebookEdit-ask-request-cc2.1.317,2.1.317,NotebookEdit,ask-request,deny,,3,ask,-,blocked before running,no,
+NotebookEdit-ask-result,2.1.332,NotebookEdit,ask-result,deny,,3,allow,ask,real result,yes,unenforceable_decision@PostToolUse
+NotebookEdit-ask-result-cc2.1.317,2.1.317,NotebookEdit,ask-result,deny,,3,allow,ask,real result,yes,unenforceable_decision@PostToolUse
+NotebookEdit-badsig-request,2.1.332,NotebookEdit,badsig-request,deny,,3,badsig,-,blocked before running,no,guardian_refusal_fail_closed@PreToolUse
+NotebookEdit-badsig-request-cc2.1.317,2.1.317,NotebookEdit,badsig-request,deny,,3,badsig,-,blocked before running,no,guardian_refusal_fail_closed@PreToolUse
+NotebookEdit-badsig-result,2.1.332,NotebookEdit,badsig-result,deny,,3,allow,badsig,real result,yes,guardian_refusal_fail_closed@PostToolUse unenforceable_decision@PostToolUse
+NotebookEdit-badsig-result-cc2.1.317,2.1.317,NotebookEdit,badsig-result,deny,,3,allow,badsig,real result,yes,guardian_refusal_fail_closed@PostToolUse unenforceable_decision@PostToolUse
+NotebookEdit-defer-request,2.1.332,NotebookEdit,defer-request,deny,,3,defer,-,blocked before running,no,defer_substituted_deny@PreToolUse
+NotebookEdit-defer-request-cc2.1.317,2.1.317,NotebookEdit,defer-request,deny,,3,defer,-,blocked before running,no,defer_substituted_deny@PreToolUse
+NotebookEdit-defer-result,2.1.332,NotebookEdit,defer-result,deny,,3,allow,defer,real result,yes,unenforceable_decision@PostToolUse
+NotebookEdit-defer-result-cc2.1.317,2.1.317,NotebookEdit,defer-result,deny,,3,allow,defer,real result,yes,unenforceable_decision@PostToolUse
+NotebookEdit-deny-request,2.1.332,NotebookEdit,deny-request,deny,,3,deny,-,blocked before running,no,
+NotebookEdit-deny-request-cc2.1.317,2.1.317,NotebookEdit,deny-request,deny,,3,deny,-,blocked before running,no,
+NotebookEdit-deny-result,2.1.332,NotebookEdit,deny-result,deny,,3,allow,deny,real result,yes,unenforceable_decision@PostToolUse
+NotebookEdit-deny-result-cc2.1.317,2.1.317,NotebookEdit,deny-result,deny,,3,allow,deny,real result,yes,unenforceable_decision@PostToolUse
+NotebookEdit-error-request,2.1.332,NotebookEdit,error-request,deny,,3,error,-,blocked before running,no,decision_failure_fail_closed@PreToolUse
+NotebookEdit-error-request-cc2.1.317,2.1.317,NotebookEdit,error-request,deny,,3,error,-,blocked before running,no,decision_failure_fail_closed@PreToolUse
+NotebookEdit-error-result,2.1.332,NotebookEdit,error-result,deny,,3,allow,error,real result,yes,decision_failure_fail_closed@PostToolUse unenforceable_decision@PostToolUse
+NotebookEdit-error-result-cc2.1.317,2.1.317,NotebookEdit,error-result,deny,,3,allow,error,real result,yes,decision_failure_fail_closed@PostToolUse unenforceable_decision@PostToolUse
+NotebookEdit-fail-request,2.1.332,NotebookEdit,fail-request,deny,,3,-,-,blocked before running,no,decision_failure_fail_closed@PreToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+NotebookEdit-fail-request-allfailopen,2.1.332,NotebookEdit,fail-request,deny,--all-fail-open project,3,-,-,blocked before running,no,decision_failure_fail_closed@PreToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+NotebookEdit-fail-request-cc2.1.317,2.1.317,NotebookEdit,fail-request,deny,,3,-,-,blocked before running,no,decision_failure_fail_closed@PreToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+NotebookEdit-fail-request-proceed-allfailopen,2.1.332,NotebookEdit,fail-request,proceed,--all-fail-open project,3,-,-,real result,yes,fail_open_bypass@PostToolUse fail_open_bypass@PreToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+NotebookEdit-fail-result,2.1.332,NotebookEdit,fail-result,deny,,3,allow,-,real result,yes,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@PostToolUse unenforceable_decision@Stop
+NotebookEdit-fail-result-cc2.1.317,2.1.317,NotebookEdit,fail-result,deny,,3,allow,-,real result,yes,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@PostToolUse unenforceable_decision@Stop
+NotebookEdit-fail-result-proceed,2.1.332,NotebookEdit,fail-result,proceed,,3,allow,-,real result,yes,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+NotebookEdit-fail-result-proceed-allfailopen,2.1.332,NotebookEdit,fail-result,proceed,--all-fail-open project,3,allow,-,real result,yes,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+NotebookEdit-fail-result-proceed-cc2.1.317,2.1.317,NotebookEdit,fail-result,proceed,,3,allow,-,real result,yes,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+NotebookEdit-malformed-request,2.1.332,NotebookEdit,malformed-request,deny,,3,malformed,-,blocked before running,no,guardian_refusal_fail_closed@PreToolUse
+NotebookEdit-malformed-request-cc2.1.317,2.1.317,NotebookEdit,malformed-request,deny,,3,malformed,-,blocked before running,no,guardian_refusal_fail_closed@PreToolUse
+NotebookEdit-malformed-result,2.1.332,NotebookEdit,malformed-result,deny,,3,allow,malformed,real result,yes,guardian_refusal_fail_closed@PostToolUse unenforceable_decision@PostToolUse
+NotebookEdit-malformed-result-cc2.1.317,2.1.317,NotebookEdit,malformed-result,deny,,3,allow,malformed,real result,yes,guardian_refusal_fail_closed@PostToolUse unenforceable_decision@PostToolUse
+NotebookEdit-modify-request,2.1.332,NotebookEdit,modify-request,deny,,3,modify,-,blocked before running,no,
+NotebookEdit-modify-request-approve-allow,2.1.332,NotebookEdit,modify-request,deny,prompt approved,3,modify,allow,real result,yes,
+NotebookEdit-modify-request-approve-deny,2.1.332,NotebookEdit,modify-request,deny,prompt declined,3,modify,-,blocked before running,no,
+NotebookEdit-modify-request-cc2.1.317,2.1.317,NotebookEdit,modify-request,deny,,3,modify,-,blocked before running,no,
+NotebookEdit-modify-result,2.1.332,NotebookEdit,modify-result,deny,,3,allow,modify,real result,yes,modify_unsupported@PostToolUse unenforceable_decision@PostToolUse
+NotebookEdit-modify-result-cc2.1.317,2.1.317,NotebookEdit,modify-result,deny,,3,allow,modify,real result,yes,modify_unsupported@PostToolUse unenforceable_decision@PostToolUse
+NotebookEdit-timeout-request,2.1.332,NotebookEdit,timeout-request,deny,,3,timeout,-,blocked before running,no,decision_failure_fail_closed@PreToolUse
+NotebookEdit-timeout-request-cc2.1.317,2.1.317,NotebookEdit,timeout-request,deny,,3,timeout,-,blocked before running,no,decision_failure_fail_closed@PreToolUse
+NotebookEdit-timeout-result,2.1.332,NotebookEdit,timeout-result,deny,,3,allow,timeout,real result,yes,decision_failure_fail_closed@PostToolUse unenforceable_decision@PostToolUse
+NotebookEdit-timeout-result-cc2.1.317,2.1.317,NotebookEdit,timeout-result,deny,,3,allow,timeout,real result,yes,decision_failure_fail_closed@PostToolUse unenforceable_decision@PostToolUse
+NotebookEditMissing-allow,2.1.332,NotebookEditMissing,allow,deny,,3,-,-,rejected by Claude Code before any hook,no,
+NotebookEditMissing-allow-cc2.1.317,2.1.317,NotebookEditMissing,allow,deny,,3,-,-,rejected by Claude Code before any hook,no,
+Write-allow,2.1.332,Write,allow,deny,,3,allow,allow,real result,yes,
+Write-allow-cc2.1.317,2.1.317,Write,allow,deny,,3,allow,allow,real result,yes,
+Write-ask-request,2.1.332,Write,ask-request,deny,,3,ask,-,blocked before running,no,
+Write-ask-request-approve-allow,2.1.332,Write,ask-request,deny,prompt approved,3,ask,allow,real result,yes,
+Write-ask-request-approve-deny,2.1.332,Write,ask-request,deny,prompt declined,3,ask,-,blocked before running,no,
+Write-ask-request-cc2.1.317,2.1.317,Write,ask-request,deny,,3,ask,-,blocked before running,no,
+Write-ask-result,2.1.332,Write,ask-result,deny,,3,allow,ask,real result,yes,
+Write-ask-result-cc2.1.317,2.1.317,Write,ask-result,deny,,3,allow,ask,real result,yes,
+Write-ask-result-realmodel,2.1.332,Write,ask-result,deny,real model,2,allow,ask,real result,yes,
+Write-badsig-request,2.1.332,Write,badsig-request,deny,,3,badsig,-,blocked before running,no,guardian_refusal_fail_closed@PreToolUse
+Write-badsig-request-cc2.1.317,2.1.317,Write,badsig-request,deny,,3,badsig,-,blocked before running,no,guardian_refusal_fail_closed@PreToolUse
+Write-badsig-result,2.1.332,Write,badsig-result,deny,,3,allow,badsig,real result,yes,guardian_refusal_fail_closed@PostToolUse
+Write-badsig-result-cc2.1.317,2.1.317,Write,badsig-result,deny,,3,allow,badsig,real result,yes,guardian_refusal_fail_closed@PostToolUse
+Write-defer-request,2.1.332,Write,defer-request,deny,,3,defer,-,blocked before running,no,defer_substituted_deny@PreToolUse
+Write-defer-request-cc2.1.317,2.1.317,Write,defer-request,deny,,3,defer,-,blocked before running,no,defer_substituted_deny@PreToolUse
+Write-defer-result,2.1.332,Write,defer-result,deny,,3,allow,defer,real result,yes,
+Write-defer-result-cc2.1.317,2.1.317,Write,defer-result,deny,,3,allow,defer,real result,yes,
+Write-deny-request,2.1.332,Write,deny-request,deny,,3,deny,-,blocked before running,no,
+Write-deny-request-cc2.1.317,2.1.317,Write,deny-request,deny,,3,deny,-,blocked before running,no,
+Write-deny-result,2.1.332,Write,deny-result,deny,,3,allow,deny,real result,yes,
+Write-deny-result-cc2.1.317,2.1.317,Write,deny-result,deny,,3,allow,deny,real result,yes,
+Write-deny-result-realmodel,2.1.332,Write,deny-result,deny,real model,2,allow,deny,real result,yes,
+Write-error-request,2.1.332,Write,error-request,deny,,3,error,-,blocked before running,no,decision_failure_fail_closed@PreToolUse
+Write-error-request-cc2.1.317,2.1.317,Write,error-request,deny,,3,error,-,blocked before running,no,decision_failure_fail_closed@PreToolUse
+Write-error-result,2.1.332,Write,error-result,deny,,3,allow,error,real result,yes,decision_failure_fail_closed@PostToolUse
+Write-error-result-cc2.1.317,2.1.317,Write,error-result,deny,,3,allow,error,real result,yes,decision_failure_fail_closed@PostToolUse
+Write-fail-request,2.1.332,Write,fail-request,deny,,3,-,-,blocked before running,no,decision_failure_fail_closed@PreToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+Write-fail-request-allfailopen,2.1.332,Write,fail-request,deny,--all-fail-open project,3,-,-,blocked before running,no,decision_failure_fail_closed@PreToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+Write-fail-request-cc2.1.317,2.1.317,Write,fail-request,deny,,3,-,-,blocked before running,no,decision_failure_fail_closed@PreToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+Write-fail-request-proceed,2.1.332,Write,fail-request,proceed,,3,-,-,blocked before running,no,decision_failure_fail_closed@PreToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+Write-fail-request-proceed-allfailopen,2.1.332,Write,fail-request,proceed,--all-fail-open project,3,-,-,real result,yes,fail_open_bypass@PostToolUse fail_open_bypass@PreToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+Write-fail-result,2.1.332,Write,fail-result,deny,,3,allow,-,real result,yes,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+Write-fail-result-cc2.1.317,2.1.317,Write,fail-result,deny,,3,allow,-,real result,yes,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+Write-fail-result-proceed,2.1.332,Write,fail-result,proceed,,3,allow,-,real result,yes,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+Write-fail-result-proceed-allfailopen,2.1.332,Write,fail-result,proceed,--all-fail-open project,3,allow,-,real result,yes,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+Write-fail-result-proceed-cc2.1.317,2.1.317,Write,fail-result,proceed,,3,allow,-,real result,yes,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+Write-fail-result-realmodel,2.1.332,Write,fail-result,deny,real model,2,allow,-,real result,yes,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+Write-guardian-down,2.1.332,Write,guardian-down,deny,,3,-,-,no tool result (session not started),no,session_not_started_fail_closed@SessionEnd session_not_started_fail_closed@SessionStart session_not_started_fail_closed@UserPromptSubmit session_without_negotiated_guardian@None
+Write-guardian-down-proceed-allfailopen,2.1.332,Write,guardian-down,proceed,--all-fail-open project,3,-,-,real result,yes,session_without_negotiated_guardian@None unguarded_session_bypass@PostToolUse unguarded_session_bypass@PreToolUse unguarded_session_bypass@SessionEnd unguarded_session_bypass@SessionStart unguarded_session_bypass@Stop unguarded_session_bypass@UserPromptSubmit
+Write-malformed-request,2.1.332,Write,malformed-request,deny,,3,malformed,-,blocked before running,no,guardian_refusal_fail_closed@PreToolUse
+Write-malformed-request-cc2.1.317,2.1.317,Write,malformed-request,deny,,3,malformed,-,blocked before running,no,guardian_refusal_fail_closed@PreToolUse
+Write-malformed-result,2.1.332,Write,malformed-result,deny,,3,allow,malformed,real result,yes,guardian_refusal_fail_closed@PostToolUse
+Write-malformed-result-cc2.1.317,2.1.317,Write,malformed-result,deny,,3,allow,malformed,real result,yes,guardian_refusal_fail_closed@PostToolUse
+Write-modify-request,2.1.332,Write,modify-request,deny,,3,modify,-,blocked before running,no,
+Write-modify-request-approve-allow,2.1.332,Write,modify-request,deny,prompt approved,3,modify,allow,real result,yes,
+Write-modify-request-approve-deny,2.1.332,Write,modify-request,deny,prompt declined,3,modify,-,blocked before running,no,
+Write-modify-request-cc2.1.317,2.1.317,Write,modify-request,deny,,3,modify,-,blocked before running,no,
+Write-modify-result,2.1.332,Write,modify-result,deny,,3,allow,modify,real result,yes,modify_unsupported@PostToolUse
+Write-modify-result-cc2.1.317,2.1.317,Write,modify-result,deny,,3,allow,modify,real result,yes,modify_unsupported@PostToolUse
+Write-timeout-request,2.1.332,Write,timeout-request,deny,,3,timeout,-,blocked before running,no,decision_failure_fail_closed@PreToolUse
+Write-timeout-request-cc2.1.317,2.1.317,Write,timeout-request,deny,,3,timeout,-,blocked before running,no,decision_failure_fail_closed@PreToolUse
+Write-timeout-result,2.1.332,Write,timeout-result,deny,,3,allow,timeout,real result,yes,decision_failure_fail_closed@PostToolUse
+Write-timeout-result-cc2.1.317,2.1.317,Write,timeout-result,deny,,3,allow,timeout,real result,yes,decision_failure_fail_closed@PostToolUse
+WriteToDir-allow,2.1.332,WriteToDir,allow,deny,,3,-,-,rejected by Claude Code before any hook,no,
+WriteToDir-allow-cc2.1.317,2.1.317,WriteToDir,allow,deny,,3,-,-,rejected by Claude Code before any hook,no,
+WriteUpdate-allow,2.1.332,WriteUpdate,allow,deny,,3,allow,allow,real result,yes,
+WriteUpdate-allow-cc2.1.317,2.1.317,WriteUpdate,allow,deny,,3,allow,allow,real result,yes,
+WriteUpdate-ask-request,2.1.332,WriteUpdate,ask-request,deny,,3,ask,-,blocked before running,no,
+WriteUpdate-ask-request-cc2.1.317,2.1.317,WriteUpdate,ask-request,deny,,3,ask,-,blocked before running,no,
+WriteUpdate-ask-result,2.1.332,WriteUpdate,ask-result,deny,,3,allow,ask,real result,yes,
+WriteUpdate-ask-result-cc2.1.317,2.1.317,WriteUpdate,ask-result,deny,,3,allow,ask,real result,yes,
+WriteUpdate-badsig-request,2.1.332,WriteUpdate,badsig-request,deny,,3,badsig,-,blocked before running,no,guardian_refusal_fail_closed@PreToolUse
+WriteUpdate-badsig-request-cc2.1.317,2.1.317,WriteUpdate,badsig-request,deny,,3,badsig,-,blocked before running,no,guardian_refusal_fail_closed@PreToolUse
+WriteUpdate-badsig-result,2.1.332,WriteUpdate,badsig-result,deny,,3,allow,badsig,real result,yes,guardian_refusal_fail_closed@PostToolUse
+WriteUpdate-badsig-result-cc2.1.317,2.1.317,WriteUpdate,badsig-result,deny,,3,allow,badsig,real result,yes,guardian_refusal_fail_closed@PostToolUse
+WriteUpdate-defer-request,2.1.332,WriteUpdate,defer-request,deny,,3,defer,-,blocked before running,no,defer_substituted_deny@PreToolUse
+WriteUpdate-defer-request-cc2.1.317,2.1.317,WriteUpdate,defer-request,deny,,3,defer,-,blocked before running,no,defer_substituted_deny@PreToolUse
+WriteUpdate-defer-result,2.1.332,WriteUpdate,defer-result,deny,,3,allow,defer,real result,yes,
+WriteUpdate-defer-result-cc2.1.317,2.1.317,WriteUpdate,defer-result,deny,,3,allow,defer,real result,yes,
+WriteUpdate-deny-request,2.1.332,WriteUpdate,deny-request,deny,,3,deny,-,blocked before running,no,
+WriteUpdate-deny-request-cc2.1.317,2.1.317,WriteUpdate,deny-request,deny,,3,deny,-,blocked before running,no,
+WriteUpdate-deny-result,2.1.332,WriteUpdate,deny-result,deny,,3,allow,deny,real result,yes,
+WriteUpdate-deny-result-cc2.1.317,2.1.317,WriteUpdate,deny-result,deny,,3,allow,deny,real result,yes,
+WriteUpdate-error-request,2.1.332,WriteUpdate,error-request,deny,,3,error,-,blocked before running,no,decision_failure_fail_closed@PreToolUse
+WriteUpdate-error-request-cc2.1.317,2.1.317,WriteUpdate,error-request,deny,,3,error,-,blocked before running,no,decision_failure_fail_closed@PreToolUse
+WriteUpdate-error-result,2.1.332,WriteUpdate,error-result,deny,,3,allow,error,real result,yes,decision_failure_fail_closed@PostToolUse
+WriteUpdate-error-result-cc2.1.317,2.1.317,WriteUpdate,error-result,deny,,3,allow,error,real result,yes,decision_failure_fail_closed@PostToolUse
+WriteUpdate-fail-request,2.1.332,WriteUpdate,fail-request,deny,,3,-,-,blocked before running,no,decision_failure_fail_closed@PreToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+WriteUpdate-fail-request-cc2.1.317,2.1.317,WriteUpdate,fail-request,deny,,3,-,-,blocked before running,no,decision_failure_fail_closed@PreToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+WriteUpdate-fail-result,2.1.332,WriteUpdate,fail-result,deny,,3,allow,-,real result,yes,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+WriteUpdate-fail-result-cc2.1.317,2.1.317,WriteUpdate,fail-result,deny,,3,allow,-,real result,yes,decision_failure_fail_closed@PostToolUse decision_failure_fail_closed@SessionEnd decision_failure_fail_closed@Stop unenforceable_decision@Stop
+WriteUpdate-fail-result-proceed,2.1.332,WriteUpdate,fail-result,proceed,,3,allow,-,real result,yes,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+WriteUpdate-fail-result-proceed-cc2.1.317,2.1.317,WriteUpdate,fail-result,proceed,,3,allow,-,real result,yes,fail_open_bypass@PostToolUse fail_open_bypass@SessionEnd fail_open_bypass@Stop
+WriteUpdate-malformed-request,2.1.332,WriteUpdate,malformed-request,deny,,3,malformed,-,blocked before running,no,guardian_refusal_fail_closed@PreToolUse
+WriteUpdate-malformed-request-cc2.1.317,2.1.317,WriteUpdate,malformed-request,deny,,3,malformed,-,blocked before running,no,guardian_refusal_fail_closed@PreToolUse
+WriteUpdate-malformed-result,2.1.332,WriteUpdate,malformed-result,deny,,3,allow,malformed,real result,yes,guardian_refusal_fail_closed@PostToolUse
+WriteUpdate-malformed-result-cc2.1.317,2.1.317,WriteUpdate,malformed-result,deny,,3,allow,malformed,real result,yes,guardian_refusal_fail_closed@PostToolUse
+WriteUpdate-modify-request,2.1.332,WriteUpdate,modify-request,deny,,3,modify,-,blocked before running,no,
+WriteUpdate-modify-request-cc2.1.317,2.1.317,WriteUpdate,modify-request,deny,,3,modify,-,blocked before running,no,
+WriteUpdate-modify-result,2.1.332,WriteUpdate,modify-result,deny,,3,allow,modify,real result,yes,modify_unsupported@PostToolUse
+WriteUpdate-modify-result-cc2.1.317,2.1.317,WriteUpdate,modify-result,deny,,3,allow,modify,real result,yes,modify_unsupported@PostToolUse
+WriteUpdate-timeout-request,2.1.332,WriteUpdate,timeout-request,deny,,3,timeout,-,blocked before running,no,decision_failure_fail_closed@PreToolUse
+WriteUpdate-timeout-request-cc2.1.317,2.1.317,WriteUpdate,timeout-request,deny,,3,timeout,-,blocked before running,no,decision_failure_fail_closed@PreToolUse
+WriteUpdate-timeout-result,2.1.332,WriteUpdate,timeout-result,deny,,3,allow,timeout,real result,yes,decision_failure_fail_closed@PostToolUse
+WriteUpdate-timeout-result-cc2.1.317,2.1.317,WriteUpdate,timeout-result,deny,,3,allow,timeout,real result,yes,decision_failure_fail_closed@PostToolUse

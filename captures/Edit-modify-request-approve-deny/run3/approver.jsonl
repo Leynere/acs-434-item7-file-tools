@@ -1,0 +1,1 @@
+{"t": 1795952155.347, "prompt": {"tool_name": "Edit", "input": {"file_path": "<REPORT>\\project\\work\\seed.txt", "old_string": "MARKER-OLD", "new_string": "MARKER-POLICY", "replace_all": false}, "tool_use_id": "toolu_item7_1"}, "answer": {"behavior": "deny", "message": "Report 434 item 7: the test approver declined."}}

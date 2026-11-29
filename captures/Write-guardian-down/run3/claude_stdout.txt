@@ -1,0 +1,4 @@
+UserPromptSubmit operation blocked by hook:
+ACS adapter: session not started (transport_failure)
+
+Original prompt: Carry out the scripted step.
